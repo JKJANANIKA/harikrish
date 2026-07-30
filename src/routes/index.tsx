@@ -2,9 +2,17 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
 import { Frame } from "@/components/Frame";
-import { ArrowUpRight, Sparkles } from "lucide-react";
-import { PORTFOLIO } from "@/lib/portfolio.config";
+import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download } from "lucide-react";
+import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import portrait from "@/assets/hari_krish_dark.png";
+
+import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
+import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
+import deepooThumb from "@/assets/deepoo/eid_sale_banner.jpg";
+import pinkstoriesThumb from "@/assets/pinkstories/sharara_suit.jpg";
+import reviashThumb from "@/assets/reviash/aug_new_arrival.jpg";
+import wepixThumb from "@/assets/wepix/logo.jpg";
+import lifaThumb from "@/assets/lifa/summer_collection_banner.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -24,6 +32,29 @@ export const Route = createFileRoute("/")({
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
+const PROJECTS = [
+  { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system — logo, colour, and campaign toolkit for a digital media studio." },
+  { id: "02", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb, blurb: "Seasonal ad creatives and web banners built for high-velocity performance campaigns." },
+  { id: "03", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb, blurb: "Editorial fashion visuals and monthly campaign artwork across social and web." },
+  { id: "04", title: "Deepoo Designer", cat: "Identity · Design", year: "2023", href: "/works/deepoo", thumb: deepooThumb, blurb: "Festive sale identity and promotional design across print and digital placements." },
+  { id: "05", title: "Pinkstories", cat: "Social · Creative", year: "2023", href: "/works/pinkstories", thumb: pinkstoriesThumb, blurb: "Product-led social creatives with a consistent, elegant ethnic-wear visual language." },
+  { id: "06", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb, blurb: "New-arrival campaigns and digital brand assets for a growing fashion label." },
+  { id: "07", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb, blurb: "Playful kidswear campaign banners tuned for seasonal collection launches." },
+] as const;
+
+const SKILL_GROUPS = [
+  { n: "01", title: "Graphic Design", items: ["Photoshop", "Illustrator", "CorelDraw", "Logo & Identity", "Brochures", "Print Layout"] },
+  { n: "02", title: "Video & Motion", items: ["Premiere Pro", "CapCut", "Promo Edits", "Reels & Shorts", "Colour & Sound", "Ad Cutdowns"] },
+  { n: "03", title: "Digital & UI", items: ["Figma", "Adobe XD", "Canva", "Web Banners", "Landing Visuals", "Responsive Layouts"] },
+  { n: "04", title: "Craft & Team", items: PORTFOLIO.skills.soft.concat(["Art Direction", "Client Reviews"]) },
+];
+
+const ICONS = { Mail, Phone, MapPin } as const;
+
+function SectionLabel({ children }: { children: React.ReactNode }) {
+  return <div className="tag mb-4">{children}</div>;
+}
+
 function Index() {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll();
@@ -34,7 +65,6 @@ function Index() {
 
   const springCfg = { stiffness: 120, damping: 24, mass: 0.4 } as const;
 
-  // Parallax layers
   const textY = useSpring(useTransform(heroProgress, [0, 1], [0, -140]), springCfg);
   const portraitY = useSpring(useTransform(heroProgress, [0, 1], [0, 90]), springCfg);
   const orbY = useSpring(useTransform(heroProgress, [0, 1], [0, 220]), springCfg);
@@ -59,7 +89,7 @@ function Index() {
               className="tag glass-card mb-8 inline-flex items-center gap-2 rounded-full px-4 py-2"
             >
               <Sparkles className="h-3 w-3 text-accent" />
-              {PORTFOLIO.hero.tagline}
+              AVAILABLE FOR SELECT PROJECTS · 2026
             </motion.div>
 
             <motion.h1
@@ -79,7 +109,8 @@ function Index() {
               transition={{ duration: 0.9, delay: 0.24, ease }}
               className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg"
             >
-              {PORTFOLIO.hero.intro}
+              I design <span className="text-foreground">brand systems</span> and edit{" "}
+              <span className="text-foreground">video that sells</span> — {PORTFOLIO.hero.intro}
             </motion.p>
 
             <motion.div
@@ -88,18 +119,15 @@ function Index() {
               transition={{ duration: 0.9, delay: 0.36, ease }}
               className="mt-9 flex flex-wrap items-center gap-3"
             >
-              <Link
-                to="/works"
-                className="btn-glow inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium"
-              >
+              <a href="#work" className="btn-glow inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium">
                 See the work <ArrowUpRight className="h-4 w-4" />
-              </Link>
-              <Link
-                to="/contact"
+              </a>
+              <a
+                href="#contact"
                 className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
               >
                 Start a project
-              </Link>
+              </a>
             </motion.div>
 
             <motion.div
@@ -170,14 +198,59 @@ function Index() {
         </motion.div>
       </section>
 
-      {/* Parallax stats band */}
+      {/* ABOUT */}
+      <section id="about" className="mx-auto mt-10 max-w-6xl scroll-mt-28 md:mt-24">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>ABOUT</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          A designer who cares about <span className="italic text-accent">the small things</span>.
+        </h2>
+
+        <div className="mt-10 grid gap-10 md:grid-cols-[1.4fr_1fr]">
+          <div className="space-y-5 text-muted-foreground md:text-lg">
+            <p>
+              I'm {PORTFOLIO.name.full} · a {PORTFOLIO.role.short.toLowerCase()} based in{" "}
+              {PORTFOLIO.location.city}, India. For {PORTFOLIO.about.years} I've been obsessing over two things:
+              brand visuals that feel considered, and edits that hold attention past the first second.
+            </p>
+            <p>
+              I started with print and identity work — logos, brochures, packaging — where every millimetre of
+              spacing shows. That discipline still shapes how I build social creatives, campaign banners and
+              motion pieces today.
+            </p>
+            <p>
+              Now I work across the full campaign: concept, design system, creatives and the video cutdowns
+              that carry it. Every project starts with the same question — how should this feel to look at?
+            </p>
+          </div>
+
+          <div className="glass-card rounded-2xl p-6">
+            <dl className="space-y-4 text-sm">
+              {[
+                ["Based in", PORTFOLIO.location.full],
+                ["Currently", PORTFOLIO.experience[0].company],
+                ["Focus", "Brand · Motion · Social"],
+                ["Languages", "English · Tamil"],
+                ["Approach", "Ship fast, refine slower"],
+              ].map(([k, v]) => (
+                <div key={k} className="flex items-start justify-between gap-4 border-b border-border pb-3 last:border-0 last:pb-0">
+                  <dt className="tag">{k}</dt>
+                  <dd className="text-right font-medium">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      {/* STATS BAND */}
       <motion.section
         style={{ y: statsY }}
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.8, ease }}
-        className="mx-auto mt-8 max-w-6xl md:mt-20"
+        className="mx-auto mt-16 max-w-6xl md:mt-24"
       >
         <div className="dashed-line mb-8 h-px" />
         <div className="grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-8">
@@ -197,6 +270,201 @@ function Index() {
         </div>
         <div className="tag mt-10 text-center">{PORTFOLIO.hero.disciplines}</div>
       </motion.section>
+
+      {/* WORK */}
+      <section id="work" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>SELECTED WORK</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          Projects across <span className="italic text-accent">every surface</span> I design for.
+        </h2>
+        <p className="mt-5 max-w-2xl text-muted-foreground">
+          Brand systems, campaign creatives and video — each one shipped for a real brand.
+        </p>
+
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {PROJECTS.map((p, i) => (
+            <motion.div
+              key={p.id}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: (i % 3) * 0.08, ease }}
+            >
+              <Link
+                to={p.href}
+                className="glass-card group flex h-full flex-col overflow-hidden rounded-2xl transition-transform duration-300 hover:-translate-y-1"
+              >
+                <div className="aspect-[4/3] overflow-hidden border-b border-border">
+                  <img
+                    src={p.thumb}
+                    alt={`${p.title} — cover`}
+                    loading={i < 3 ? "eager" : "lazy"}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col gap-2 p-5">
+                  <div className="flex items-center justify-between">
+                    <span className="tag">{p.id} · {p.cat}</span>
+                    <span className="tag">{p.year}</span>
+                  </div>
+                  <h3 className="serif-display text-2xl group-hover:text-accent md:text-3xl">{p.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{p.blurb}</p>
+                  <span className="tag mt-auto inline-flex items-center gap-1 pt-3 text-accent">
+                    VIEW CASE <ArrowUpRight className="h-3 w-3" />
+                  </span>
+                </div>
+              </Link>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className="mt-10">
+          <Link to="/works" className="tag bracket hover:text-foreground">ALL WORKS</Link>
+        </div>
+      </section>
+
+      {/* SKILLS */}
+      <section id="skills" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>CRAFT</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          A toolkit I've earned <span className="italic text-accent">one project at a time</span>.
+        </h2>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {SKILL_GROUPS.map((g, i) => (
+            <motion.div
+              key={g.title}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: (i % 2) * 0.08, ease }}
+              className="glass-card rounded-2xl p-6"
+            >
+              <div className="flex items-baseline justify-between">
+                <h3 className="serif-display text-2xl md:text-3xl">{g.title}</h3>
+                <span className="tag text-accent">{g.n}</span>
+              </div>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {g.items.map((s) => (
+                  <span key={s} className="tag rounded-full border border-border px-3 py-1.5">
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* JOURNEY */}
+      <section id="journey" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>JOURNEY</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          From print layouts to <span className="italic text-accent">campaigns that move</span>.
+        </h2>
+
+        <div className="mt-12 space-y-6">
+          {PORTFOLIO.experience.map((e, i) => (
+            <motion.div
+              key={e.company}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: i * 0.06, ease }}
+              className="glass-card grid gap-5 rounded-2xl p-6 md:grid-cols-[180px_1fr]"
+            >
+              <div className="tag text-accent">{e.range}</div>
+              <div>
+                <h3 className="serif-display text-2xl md:text-3xl">{e.role}</h3>
+                <div className="tag mt-2">{e.company}</div>
+                <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
+                  {e.bullets.map((b) => (
+                    <li key={b} className="flex gap-3">
+                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </motion.div>
+          ))}
+
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, ease }}
+            className="glass-card grid gap-5 rounded-2xl p-6 md:grid-cols-[180px_1fr]"
+          >
+            <div className="tag text-accent">{PORTFOLIO.education.range}</div>
+            <div>
+              <h3 className="serif-display text-2xl md:text-3xl">{PORTFOLIO.education.degree}</h3>
+              <div className="tag mt-2">{PORTFOLIO.education.school}</div>
+              <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
+                {PORTFOLIO.awards.map((a) => (
+                  <li key={a.title} className="flex gap-3">
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                    {a.title} · {a.source}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section id="contact" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>CONTACT</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          Let's build something <span className="italic text-accent">exceptional</span> together.
+        </h2>
+        <p className="mt-5 max-w-2xl text-muted-foreground">
+          Whether it's a fresh brand identity, a campaign that needs creatives, or a video series that needs
+          shaping — I'd love to hear what you're working on.
+        </p>
+
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {CONTACT_LINKS.map((c) => {
+            const Icon = ICONS[c.icon];
+            const inner = (
+              <>
+                <Icon className="h-4 w-4 text-accent" />
+                <div>
+                  <div className="tag">{c.label}</div>
+                  <div className="mt-1 text-sm font-medium break-all">{c.value}</div>
+                </div>
+              </>
+            );
+            return c.href ? (
+              <a key={c.label} href={c.href} className="glass-card flex items-start gap-3 rounded-2xl p-5 transition-colors hover:text-accent">
+                {inner}
+              </a>
+            ) : (
+              <div key={c.label} className="glass-card flex items-start gap-3 rounded-2xl p-5">{inner}</div>
+            );
+          })}
+        </div>
+
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href={`mailto:${PORTFOLIO.contact.email}`}
+            className="btn-glow inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium"
+          >
+            Start a project <ArrowUpRight className="h-4 w-4" />
+          </a>
+          <Link
+            to="/contact"
+            className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
+          >
+            <Download className="h-4 w-4" /> More ways to reach me
+          </Link>
+        </div>
+      </section>
     </Frame>
   );
 }
