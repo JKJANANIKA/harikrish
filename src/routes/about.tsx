@@ -59,9 +59,9 @@ function About() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-24">
-          <Field label="LOCATION" value="Tiruppur, IN — 641602" />
-          <Field label="EMAIL" value="siddarthsidhu352@gmail.com" />
-          <Field label="PHONE" value="+91 96776 14330" />
+          <Field label="LOCATION" value={PORTFOLIO.location.full} />
+          <Field label="EMAIL" value={PORTFOLIO.contact.email} />
+          <Field label="PHONE" value={PORTFOLIO.contact.phone} />
         </div>
 
         {/* Experience */}
