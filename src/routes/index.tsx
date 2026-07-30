@@ -130,6 +130,13 @@ function Index() {
               >
                 Hire me
               </a>
+              <a
+                href={resumePdf.url}
+                download
+                className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
+              >
+                Download CV <Download className="h-4 w-4" />
+              </a>
             </motion.div>
 
             <motion.div
@@ -538,11 +545,18 @@ function Index() {
           >
             Hire me <ArrowUpRight className="h-4 w-4" />
           </a>
+          <a
+            href={resumePdf.url}
+            download
+            className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
+          >
+            Download CV <Download className="h-4 w-4" />
+          </a>
           <Link
             to="/contact"
             className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
           >
-            <Download className="h-4 w-4" /> More ways to reach me
+            More ways to reach me
           </Link>
         </div>
       </section>
