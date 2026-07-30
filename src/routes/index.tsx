@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
 import { Frame } from "@/components/Frame";
-import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download } from "lucide-react";
+import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import portrait from "@/assets/hari_krish_dark.png";
 
@@ -358,63 +358,107 @@ function Index() {
         </div>
       </section>
 
-      {/* JOURNEY */}
+      {/* JOURNEY — resume layout */}
       <section id="journey" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
         <div className="dashed-line mb-10 h-px" />
-        <SectionLabel>JOURNEY</SectionLabel>
-        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
-          From print layouts to <span className="italic text-accent">campaigns that move</span>.
-        </h2>
-
-        <div className="mt-12 space-y-6">
-          {PORTFOLIO.experience.map((e, i) => (
-            <motion.div
-              key={e.company}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, delay: i * 0.06, ease }}
-              className="glass-card grid gap-5 rounded-2xl p-6 md:grid-cols-[180px_1fr]"
-            >
-              <div className="tag text-accent">{e.range}</div>
-              <div>
-                <h3 className="serif-display text-2xl md:text-3xl">{e.role}</h3>
-                <div className="tag mt-2">{e.company}</div>
-                <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-                  {e.bullets.map((b) => (
-                    <li key={b} className="flex gap-3">
-                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                      {b}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </motion.div>
-          ))}
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, ease }}
-            className="glass-card grid gap-5 rounded-2xl p-6 md:grid-cols-[180px_1fr]"
+        <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4 sm:flex sm:flex-wrap sm:items-end sm:justify-between">
+          <div className="min-w-0">
+            <SectionLabel>
+              <span className="mr-3 inline-block h-px w-8 align-middle bg-accent" />
+              RESUME
+            </SectionLabel>
+            <h2 className="serif-display text-4xl md:text-6xl">
+              Experience &amp; <span className="italic text-accent">education</span>.
+            </h2>
+          </div>
+          <a
+            href={`mailto:${PORTFOLIO.contact.email}?subject=CV%20request`}
+            className="btn-glow inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-medium"
           >
-            <div className="tag text-accent">{PORTFOLIO.education.range}</div>
-            <div>
-              <h3 className="serif-display text-2xl md:text-3xl">{PORTFOLIO.education.degree}</h3>
-              <div className="tag mt-2">{PORTFOLIO.education.school}</div>
-              <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-                {PORTFOLIO.awards.map((a) => (
-                  <li key={a.title} className="flex gap-3">
-                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                    {a.title} · {a.source}
-                  </li>
-                ))}
-              </ul>
+            Download CV <Download className="h-4 w-4" />
+          </a>
+        </div>
+
+        <div className="mt-14 grid gap-14 md:grid-cols-2 md:gap-12">
+          {/* Experience */}
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-border bg-card">
+                <Briefcase className="h-4 w-4 text-accent" />
+              </span>
+              <h3 className="serif-display text-2xl md:text-3xl">Experience</h3>
             </div>
-          </motion.div>
+
+            <div className="mt-8 space-y-10 border-l border-border pl-6">
+              {PORTFOLIO.experience.map((e, i) => (
+                <motion.div
+                  key={e.company}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{ duration: 0.55, delay: i * 0.06, ease }}
+                  className="relative"
+                >
+                  <span className="absolute -left-[27px] top-1.5 h-2 w-2 rounded-full bg-accent" />
+                  <div className="tag">{e.range}</div>
+                  <h4 className="mt-1 text-base font-semibold md:text-lg">{e.role}</h4>
+                  <div className="text-sm text-muted-foreground">{e.company}</div>
+                  <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+                    {e.bullets.map((b) => (
+                      <li key={b} className="flex gap-3">
+                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+
+          {/* Education */}
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-border bg-card">
+                <GraduationCap className="h-4 w-4 text-accent" />
+              </span>
+              <h3 className="serif-display text-2xl md:text-3xl">Education</h3>
+            </div>
+
+            <div className="mt-8 space-y-10 border-l border-border pl-6">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ duration: 0.55, ease }}
+                className="relative"
+              >
+                <span className="absolute -left-[27px] top-1.5 h-2 w-2 rounded-full bg-accent" />
+                <div className="tag">{PORTFOLIO.education.range}</div>
+                <h4 className="mt-1 text-base font-semibold md:text-lg">{PORTFOLIO.education.degree}</h4>
+                <div className="text-sm text-muted-foreground">{PORTFOLIO.education.school}</div>
+              </motion.div>
+
+              {PORTFOLIO.awards.map((a, i) => (
+                <motion.div
+                  key={a.title}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{ duration: 0.55, delay: (i + 1) * 0.06, ease }}
+                  className="relative"
+                >
+                  <span className="absolute -left-[27px] top-1.5 h-2 w-2 rounded-full bg-accent" />
+                  <div className="tag">AWARD</div>
+                  <h4 className="mt-1 text-base font-semibold md:text-lg">{a.title}</h4>
+                  <div className="text-sm text-muted-foreground">{a.source}</div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
+
 
       {/* CONTACT */}
       <section id="contact" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
