@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { Frame } from "@/components/Frame";
 import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
-import portrait from "@/assets/hari_krish_dark.png";
+import portrait from "@/assets/krish2.png.asset.json";
 
 import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
 import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
