@@ -6,6 +6,7 @@ import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, Gradu
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import { TOOLS } from "@/components/ToolLogos";
 import portrait from "@/assets/krish2.png.asset.json";
+import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
 
 import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
 import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
@@ -406,7 +407,8 @@ function Index() {
             </h2>
           </div>
           <a
-            href={`mailto:${PORTFOLIO.contact.email}?subject=CV%20request`}
+            href={resumePdf.url}
+            download="Hari_Krishna_Sr.Graphic_Designer.pdf"
             className="btn-glow inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-medium"
           >
             Download CV <Download className="h-4 w-4" />
