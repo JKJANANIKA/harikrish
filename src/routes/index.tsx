@@ -46,7 +46,7 @@ const SKILL_GROUPS = [
   { n: "01", title: "Graphic Design", items: ["Photoshop", "Illustrator", "CorelDraw", "Logo & Identity", "Brochures", "Print Layout"] },
   { n: "02", title: "Video & Motion", items: ["Premiere Pro", "CapCut", "Promo Edits", "Reels & Shorts", "Colour & Sound", "Ad Cutdowns"] },
   { n: "03", title: "Digital & UI", items: ["Figma", "Adobe XD", "Canva", "Web Banners", "Landing Visuals", "Responsive Layouts"] },
-  { n: "04", title: "Craft & Team", items: PORTFOLIO.skills.soft.concat(["Art Direction", "Client Reviews"]) },
+  { n: "04", title: "Craft & Team", items: [...PORTFOLIO.skills.soft, "Art Direction", "Client Reviews"] },
 ];
 
 const ICONS = { Mail, Phone, MapPin } as const;
