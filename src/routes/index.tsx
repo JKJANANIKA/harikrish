@@ -272,6 +272,39 @@ function Index() {
         <div className="tag mt-10 text-center">{PORTFOLIO.hero.disciplines}</div>
       </motion.section>
 
+      {/* TOOLS */}
+      <section id="tools" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>TOOLS I USE</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          Software that powers <span className="italic text-accent">my workflow.</span>
+        </h2>
+        <p className="mt-5 max-w-2xl text-muted-foreground">
+          From pixel-perfect vector work to video cuts and UI prototypes — these are the tools I live in every day.
+        </p>
+
+        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
+          {TOOLS.map((tool, i) => {
+            const Logo = tool.Logo;
+            return (
+              <motion.div
+                key={tool.name}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ duration: 0.5, delay: i * 0.06, ease }}
+                className="glass-card group flex flex-col items-center gap-4 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1"
+              >
+                <div className="h-14 w-14 transition-transform duration-300 group-hover:scale-110">
+                  <Logo />
+                </div>
+                <span className="text-center text-sm font-medium">{tool.name}</span>
+              </motion.div>
+            );
+          })}
+        </div>
+      </section>
+
       {/* WORK */}
       <section id="work" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
         <div className="dashed-line mb-10 h-px" />
