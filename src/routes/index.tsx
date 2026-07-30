@@ -32,14 +32,14 @@ function Index() {
     offset: ["start start", "end start"],
   });
 
-  const smooth = (v: typeof heroProgress) => useSpring(v, { stiffness: 120, damping: 24, mass: 0.4 });
+  const springCfg = { stiffness: 120, damping: 24, mass: 0.4 } as const;
 
   // Parallax layers
-  const textY = smooth(useTransform(heroProgress, [0, 1], [0, -140]));
-  const portraitY = smooth(useTransform(heroProgress, [0, 1], [0, 90]));
-  const orbY = smooth(useTransform(heroProgress, [0, 1], [0, 220]));
+  const textY = useSpring(useTransform(heroProgress, [0, 1], [0, -140]), springCfg);
+  const portraitY = useSpring(useTransform(heroProgress, [0, 1], [0, 90]), springCfg);
+  const orbY = useSpring(useTransform(heroProgress, [0, 1], [0, 220]), springCfg);
   const heroFade = useTransform(heroProgress, [0, 0.85], [1, 0]);
-  const statsY = smooth(useTransform(scrollYProgress, [0, 1], [0, -60]));
+  const statsY = useSpring(useTransform(scrollYProgress, [0, 1], [0, -60]), springCfg);
 
   return (
     <Frame>
