@@ -39,7 +39,7 @@ function About() {
           <div className="md:col-span-7">
             <div className="tag mb-4">[FILE 002 / PROFILE]</div>
             <h1 className="serif-display text-6xl md:text-8xl mb-8">
-              {PORTFOLIO.about.headline.split(" ")[0]} <span className="italic text-accent">{PORTFOLIO.about.headline.split(" ").slice(1).join(" ")}</span>
+              About <span className="italic text-accent">me</span>
             </h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -47,11 +47,11 @@ function About() {
               viewport={{ once: true }}
               className="text-lg md:text-xl leading-relaxed font-sans"
             >
-              {PORTFOLIO.about.bio.replace("{years}", PORTFOLIO.about.years).split(" ").map((word, i) =>
-                word === PORTFOLIO.about.years ? (
-                  <em key={i} className="text-accent not-italic font-medium">{word} </em>
+              {PORTFOLIO.about.bio.split("{years}").map((part, i) =>
+                i === 1 ? (
+                  <em key={i} className="text-accent not-italic font-medium">{PORTFOLIO.about.years}</em>
                 ) : (
-                  <span key={i}>{word} </span>
+                  <span key={i}>{part}</span>
                 )
               )}
             </motion.p>
@@ -122,21 +122,19 @@ function About() {
           <div>
             <div className="tag mb-6">[EDUCATION]</div>
             <div className="border-t border-border pt-6">
-              <div className="serif-display text-2xl">Dr. N.G.P. Arts and Science College</div>
-              <div className="text-muted-foreground mt-1">B.Com — Banking and Insurance</div>
-              <div className="tag mt-2">2016 — 2019</div>
+              <div className="serif-display text-2xl">{PORTFOLIO.education.school}</div>
+              <div className="text-muted-foreground mt-1">{PORTFOLIO.education.degree}</div>
+              <div className="tag mt-2">{PORTFOLIO.education.range}</div>
             </div>
 
             <div className="tag mb-6 mt-12">[AWARDS]</div>
             <div className="border-t border-border pt-6 space-y-4">
-              <div>
-                <div className="serif-display text-xl">Employee of the Year</div>
-                <div className="tag mt-1">WEPIX DIGITAL MEDIA</div>
-              </div>
-              <div>
-                <div className="serif-display text-xl">Best Graphic Designer & Video Editor</div>
-                <div className="tag mt-1">WEPIX DIGITAL MEDIA</div>
-              </div>
+              {PORTFOLIO.awards.map((a) => (
+                <div key={a.title}>
+                  <div className="serif-display text-xl">{a.title}</div>
+                  <div className="tag mt-1">{a.source}</div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
