@@ -56,6 +56,15 @@ function About() {
                 )
               )}
             </motion.p>
+            <div className="mt-8">
+              <a
+                href={resumePdf.url}
+                download
+                className="inline-flex items-center gap-2 border border-border px-6 py-3 text-sm font-medium transition-colors hover:border-foreground hover:text-accent"
+              >
+                Download CV <Download className="h-4 w-4" />
+              </a>
+            </div>
           </div>
         </div>
 
