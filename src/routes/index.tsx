@@ -5,7 +5,7 @@ import { Frame } from "@/components/Frame";
 import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import { TOOLS } from "@/components/ToolLogos";
-import portrait from "@/assets/krish2.png.asset.json";
+import portrait from "@/assets/krish3.png.asset.json";
 import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
 
 import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
@@ -156,14 +156,15 @@ function Index() {
             className="relative mx-auto w-full max-w-md"
           >
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
-            <div className="glass-card relative flex min-h-[520px] items-end justify-center overflow-hidden rounded-3xl pt-16">
+            <div className="glass-card relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
               <img
                 src={portrait.url}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
-                className="max-h-[520px] w-full object-contain object-bottom"
+                className="h-full w-full object-cover object-top"
                 loading="eager"
               />
             </div>
+
 
             <motion.div
               animate={{ y: [0, -10, 0] }}

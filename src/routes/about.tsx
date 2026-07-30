@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { PORTFOLIO } from "@/lib/portfolio.config";
-import hariAbout from "@/assets/hari_about.jpeg";
+import hariAbout from "@/assets/krish3.png.asset.json";
 
 export const Route = createFileRoute("/about")({
   component: About,
@@ -31,10 +31,11 @@ function About() {
         <div className="grid md:grid-cols-12 gap-10 mb-10 items-start">
           <div className="md:col-span-5">
             <img
-              src={hariAbout}
+              src={hariAbout.url}
               alt={PORTFOLIO.about.imageAlt}
-              className="w-full h-auto object-cover border border-border"
+              className="aspect-[4/5] w-full object-cover object-top border border-border"
             />
+
           </div>
           <div className="md:col-span-7">
             <div className="tag mb-4">[FILE 002 / PROFILE]</div>
