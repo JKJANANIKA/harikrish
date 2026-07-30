@@ -1,5 +1,4 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { ThemeToggle } from "./ThemeToggle";
 import { PORTFOLIO } from "@/lib/portfolio.config";
 import type { ReactNode } from "react";
 
@@ -38,7 +37,6 @@ export function Frame({ children }: { children: ReactNode }) {
                 </Link>
               );
             })}
-            <ThemeToggle />
           </nav>
         </div>
       </header>
