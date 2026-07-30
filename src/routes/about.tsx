@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
+import { Download } from "lucide-react";
 import { Frame } from "@/components/Frame";
 import { PORTFOLIO } from "@/lib/portfolio.config";
 import hariAbout from "@/assets/krish3.png.asset.json";
+import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
 
 export const Route = createFileRoute("/about")({
   component: About,
