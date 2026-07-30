@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { Frame } from "@/components/Frame";
 import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
-import portrait from "@/assets/hari_krish_dark.png";
+import portrait from "@/assets/krish2.png.asset.json";
 
 import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
 import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
@@ -156,7 +156,7 @@ function Index() {
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
             <div className="glass-card relative flex min-h-[520px] items-end justify-center overflow-hidden rounded-3xl pt-16">
               <img
-                src={portrait}
+                src={portrait.url}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
                 className="max-h-[520px] w-full object-contain object-bottom"
                 loading="eager"
