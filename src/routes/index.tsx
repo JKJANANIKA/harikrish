@@ -45,12 +45,12 @@ function Index() {
     <Frame>
       {/* HERO */}
       <section ref={heroRef} className="relative mx-auto max-w-6xl pb-24 pt-6">
-        <motion.div style={{ y: orbY }} aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <motion.div style={{ y: orbY }} aria-hidden className="pointer-events-none absolute inset-0 z-0">
           <div className="glow-orb right-[6%] top-[8%] h-[420px] w-[420px] opacity-60" />
           <div className="glow-orb -left-24 bottom-0 h-[320px] w-[320px] opacity-25" />
         </motion.div>
 
-        <div className="grid items-center gap-12 md:grid-cols-2">
+        <div className="relative z-10 grid items-center gap-12 md:grid-cols-2">
           <motion.div style={{ y: textY, opacity: heroFade }}>
             <motion.div
               initial={{ opacity: 0, y: 16 }}
@@ -126,11 +126,11 @@ function Index() {
             className="relative mx-auto w-full max-w-md"
           >
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
-            <div className="glass-card relative overflow-hidden rounded-3xl">
+            <div className="glass-card relative flex min-h-[420px] items-end justify-center overflow-hidden rounded-3xl">
               <img
                 src={portrait}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
-                className="h-full w-full object-cover"
+                className="max-h-[460px] w-full object-contain object-bottom"
                 loading="eager"
               />
             </div>
