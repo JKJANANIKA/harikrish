@@ -2,13 +2,14 @@ import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowUpRight, Mail, Phone, MapPin } from "lucide-react";
+import { PORTFOLIO } from "@/lib/portfolio.config";
 
 export const Route = createFileRoute("/contact")({
   component: Contact,
   head: () => ({
     meta: [
-      { title: "Contact — Harikrishna" },
-      { name: "description", content: "Get in touch with Harikrishna for graphic design and video editing projects." },
+      { title: `Contact — ${PORTFOLIO.name.full}` },
+      { name: "description", content: `Get in touch with ${PORTFOLIO.name.full} for ${PORTFOLIO.role.short.toLowerCase()} projects.` },
     ],
   }),
 });
@@ -27,24 +28,24 @@ function Contact() {
         </motion.h1>
 
         <div className="space-y-6">
-          <a href="mailto:siddarthsidhu352@gmail.com" className="group block border border-border p-6 hover:bg-secondary/40 transition-colors">
-            <div className="tag mb-3 flex items-center gap-2"><Mail className="w-3 h-3" /> EMAIL</div>
-            <div className="serif-display text-2xl md:text-4xl group-hover:italic transition-all flex items-center justify-between">
-              siddarthsidhu352@gmail.com
-              <ArrowUpRight className="w-6 h-6 shrink-0" />
-            </div>
-          </a>
-          <a href="tel:+919677614330" className="group block border border-border p-6 hover:bg-secondary/40 transition-colors">
-            <div className="tag mb-3 flex items-center gap-2"><Phone className="w-3 h-3" /> PHONE</div>
-            <div className="serif-display text-2xl md:text-4xl group-hover:italic transition-all flex items-center justify-between">
-              +91 96776 14330
-              <ArrowUpRight className="w-6 h-6 shrink-0" />
-            </div>
-          </a>
-          <div className="border border-border p-6">
-            <div className="tag mb-3 flex items-center gap-2"><MapPin className="w-3 h-3" /> LOCATION</div>
-            <div className="serif-display text-2xl md:text-4xl">Tiruppur, IN — 641602</div>
+        <a href={`mailto:${PORTFOLIO.contact.email}`} className="group block border border-border p-6 hover:bg-secondary/40 transition-colors">
+          <div className="tag mb-3 flex items-center gap-2"><Mail className="w-3 h-3" /> EMAIL</div>
+          <div className="serif-display text-2xl md:text-4xl group-hover:italic transition-all flex items-center justify-between">
+            {PORTFOLIO.contact.email}
+            <ArrowUpRight className="w-6 h-6 shrink-0" />
           </div>
+        </a>
+        <a href={`tel:${PORTFOLIO.contact.phone.replace(/\s/g, "")}`} className="group block border border-border p-6 hover:bg-secondary/40 transition-colors">
+          <div className="tag mb-3 flex items-center gap-2"><Phone className="w-3 h-3" /> PHONE</div>
+          <div className="serif-display text-2xl md:text-4xl group-hover:italic transition-all flex items-center justify-between">
+            {PORTFOLIO.contact.phone}
+            <ArrowUpRight className="w-6 h-6 shrink-0" />
+          </div>
+        </a>
+        <div className="border border-border p-6">
+          <div className="tag mb-3 flex items-center gap-2"><MapPin className="w-3 h-3" /> LOCATION</div>
+          <div className="serif-display text-2xl md:text-4xl">{PORTFOLIO.location.full}</div>
+        </div>
         </div>
       </div>
     </Frame>

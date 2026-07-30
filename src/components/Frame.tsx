@@ -1,5 +1,6 @@
 import { Link, useLocation } from "@tanstack/react-router";
 import { ThemeToggle } from "./ThemeToggle";
+import { PORTFOLIO } from "@/lib/portfolio.config";
 import type { ReactNode } from "react";
 
 const NAV = [
@@ -46,7 +47,7 @@ export function Frame({ children }: { children: ReactNode }) {
       <footer className="relative z-40 px-6 md:px-10 pb-5">
         <div className="dashed-line h-px mb-4" />
         <div className="flex items-center justify-between">
-          <div className="tag">HARIKRISHNA · TIRUPPUR, IN</div>
+          <div className="tag">{PORTFOLIO.name.full.toUpperCase()} · {PORTFOLIO.location.short.toUpperCase()}</div>
           <div className="tag opacity-70">© 2026</div>
         </div>
       </footer>
