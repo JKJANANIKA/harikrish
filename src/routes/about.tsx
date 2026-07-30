@@ -1,45 +1,28 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
+import { PORTFOLIO } from "@/lib/portfolio.config";
 import hariAbout from "@/assets/hari_about.jpeg";
 
 export const Route = createFileRoute("/about")({
   component: About,
   head: () => ({
     meta: [
-      { title: "About — Harikrishna" },
-      { name: "description", content: "About Harikrishna — graphic designer and video editor based in Tiruppur, India, with experience at Wepix Digital Media and Spictex." },
+      { title: `About — ${PORTFOLIO.name.full}` },
+      { name: "description", content: `About ${PORTFOLIO.name.full} — ${PORTFOLIO.role.short.toLowerCase()} based in ${PORTFOLIO.location.city}, ${PORTFOLIO.location.country}, with experience at ${PORTFOLIO.experience[0]?.company ?? ""}.` },
     ],
   }),
 });
 
-const EXPERIENCE = [
-  {
-    co: "Wepix Digital Media",
-    role: "Graphic Designer / Video Editor",
-    range: "2023 — 2026",
-    bullets: [
-      "Designed website banners, logos, and digital marketing creatives reinforcing brand identity across web and online campaigns.",
-      "Created social media creatives and video content for multiple brands — optimizing for Instagram, Facebook, and other channels.",
-      "Produced and edited promotional videos and ad creatives used across paid social and digital marketing initiatives.",
-      "Collaborated with the marketing team on visual assets for social and Google Ads, contributing to brand awareness and engagement.",
-    ],
-  },
-  {
-    co: "Spictex",
-    role: "Graphic Designer",
-    range: "2021 — 2023",
-    bullets: [
-      "Conceptualized branding materials — logos, brochures, social assets — using Photoshop, Illustrator, and CorelDraw.",
-      "Collaborated cross-functionally on client-focused designs, increasing customer acquisition by ~15%.",
-      "Led presentations and design reviews aligning creative strategy with marketing and business goals.",
-      "Applied user-centered principles and responsive layouts that supported company growth and retention.",
-    ],
-  },
-];
+const EXPERIENCE = PORTFOLIO.experience.map((e) => ({
+  co: e.company,
+  role: e.role,
+  range: e.range,
+  bullets: e.bullets,
+}));
 
-const SKILLS_TECH = ["Photoshop", "Illustrator", "CorelDraw", "Premiere Pro", "CapCut", "Adobe XD", "Figma", "Canva"];
-const SKILLS_SOFT = ["Collaboration", "Creativity", "Empathy", "Flexibility"];
+const SKILLS_TECH = PORTFOLIO.skills.technical;
+const SKILLS_SOFT = PORTFOLIO.skills.soft;
 
 function About() {
   return (
@@ -49,14 +32,14 @@ function About() {
           <div className="md:col-span-5">
             <img
               src={hariAbout}
-              alt="Harikrishna portrait"
+              alt={PORTFOLIO.about.imageAlt}
               className="w-full h-auto object-cover border border-border"
             />
           </div>
           <div className="md:col-span-7">
             <div className="tag mb-4">[FILE 002 / PROFILE]</div>
             <h1 className="serif-display text-6xl md:text-8xl mb-8">
-              About <span className="italic text-accent">me</span>
+              {PORTFOLIO.about.headline.split(" ")[0]} <span className="italic text-accent">{PORTFOLIO.about.headline.split(" ").slice(1).join(" ")}</span>
             </h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -64,10 +47,13 @@ function About() {
               viewport={{ once: true }}
               className="text-lg md:text-xl leading-relaxed font-sans"
             >
-              Creative graphic designer and video editor with{" "}
-              <em className="text-accent not-italic font-medium">5+ years</em> producing visual content for digital
-              marketing and brand communication — fluent in Adobe Creative Suite, motion editing,
-              and visual storytelling for fast-paced teams.
+              {PORTFOLIO.about.bio.replace("{years}", PORTFOLIO.about.years).split(" ").map((word, i) =>
+                word === PORTFOLIO.about.years ? (
+                  <em key={i} className="text-accent not-italic font-medium">{word} </em>
+                ) : (
+                  <span key={i}>{word} </span>
+                )
+              )}
             </motion.p>
           </div>
         </div>
