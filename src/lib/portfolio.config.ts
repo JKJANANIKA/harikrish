@@ -28,6 +28,7 @@ export const PORTFOLIO = {
   contact: {
     email: "siddarthsidhu352@gmail.com",
     phone: "+91 96776 14330",
+    whatsapp: "+919677614330",
   },
 
   social: {
@@ -36,7 +37,7 @@ export const PORTFOLIO = {
     behance: "",
     dribbble: "",
     instagram: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/hari-krishna-077132308",
     twitter: "",
   },
 
@@ -122,6 +123,18 @@ export const CONTACT_LINKS = [
     href: `tel:${PORTFOLIO.contact.phone.replace(/\s/g, "")}`,
     value: PORTFOLIO.contact.phone,
     icon: "Phone" as const,
+  },
+  {
+    label: "WHATSAPP",
+    href: `https://wa.me/${PORTFOLIO.contact.whatsapp}`,
+    value: PORTFOLIO.contact.phone,
+    icon: "MessageCircle" as const,
+  },
+  {
+    label: "LINKEDIN",
+    href: PORTFOLIO.social.linkedin,
+    value: "linkedin.com/in/hari-krishna-077132308",
+    icon: "Linkedin" as const,
   },
   {
     label: "LOCATION",
