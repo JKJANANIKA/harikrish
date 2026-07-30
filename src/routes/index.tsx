@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
 import { Frame } from "@/components/Frame";
-import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
+import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap, Linkedin, MessageCircle } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import { TOOLS } from "@/components/ToolLogos";
 import portrait from "@/assets/krish3.png.asset.json";
@@ -51,7 +51,7 @@ const SKILL_GROUPS = [
   { n: "04", title: "Craft & Team", items: [...PORTFOLIO.skills.soft, "Art Direction", "Client Reviews"] },
 ];
 
-const ICONS = { Mail, Phone, MapPin } as const;
+const ICONS = { Mail, Phone, MapPin, Linkedin, MessageCircle } as const;
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return <div className="tag mb-4">{children}</div>;
