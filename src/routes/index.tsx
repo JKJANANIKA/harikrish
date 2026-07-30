@@ -127,7 +127,7 @@ function Index() {
                 href="#contact"
                 className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
               >
-                Start a project
+                Start project
               </a>
             </motion.div>
 
@@ -533,7 +533,7 @@ function Index() {
             href={`mailto:${PORTFOLIO.contact.email}`}
             className="btn-glow inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium"
           >
-            Start a project <ArrowUpRight className="h-4 w-4" />
+            Start project <ArrowUpRight className="h-4 w-4" />
           </a>
           <Link
             to="/contact"
