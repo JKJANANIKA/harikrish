@@ -156,7 +156,7 @@ function Index() {
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
             <div className="glass-card relative flex min-h-[520px] items-end justify-center overflow-hidden rounded-3xl pt-16">
               <img
-                src={portrait}
+                src={portrait.url}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
                 className="max-h-[520px] w-full object-contain object-bottom"
                 loading="eager"
