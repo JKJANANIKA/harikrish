@@ -10,9 +10,9 @@ export const Route = createFileRoute("/works/reviash")({
   component: Reviash,
   head: () => ({
     meta: [
-      { title: "Reviash — Brand · Digital · Harikrishna" },
-      { name: "description", content: "Reviash — campaign banners and visual direction by Harikrishna." },
-      { property: "og:title", content: "Reviash — Project by Harikrishna" },
+      { title: "Reviash - Brand · Digital · Harikrishna" },
+      { name: "description", content: "Reviash - campaign banners and visual direction by Harikrishna." },
+      { property: "og:title", content: "Reviash - Project by Harikrishna" },
       { property: "og:image", content: augBanner },
     ],
   }),
@@ -72,7 +72,7 @@ function Reviash() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Digital campaign banners for Reviash — combining editorial
+              Digital campaign banners for Reviash - combining editorial
               typography with mood-driven photography to spotlight seasonal
               drops and bestsellers across web and social.
             </p>
@@ -97,7 +97,7 @@ function Reviash() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Reviash — ${ad.label}`}
+                alt={`Reviash - ${ad.label}`}
                 loading={i < 1 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />

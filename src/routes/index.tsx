@@ -20,9 +20,9 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: `${PORTFOLIO.name.full} — ${PORTFOLIO.role.short}` },
+      { title: `${PORTFOLIO.name.full} - ${PORTFOLIO.role.short}` },
       { name: "description", content: PORTFOLIO.meta.description },
-      { property: "og:title", content: `${PORTFOLIO.name.full} — ${PORTFOLIO.role.short}` },
+      { property: "og:title", content: `${PORTFOLIO.name.full} - ${PORTFOLIO.role.short}` },
       { property: "og:description", content: PORTFOLIO.meta.description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const PROJECTS = [
-  { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system — logo, colour, and campaign toolkit for a digital media studio." },
+  { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system - logo, colour, and campaign toolkit for a digital media studio." },
   { id: "02", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb, blurb: "Seasonal ad creatives and web banners built for high-velocity performance campaigns." },
   { id: "03", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb, blurb: "Editorial fashion visuals and monthly campaign artwork across social and web." },
   { id: "04", title: "Deepoo Designer", cat: "Identity · Design", year: "2023", href: "/works/deepoo", thumb: deepooThumb, blurb: "Festive sale identity and promotional design across print and digital placements." },
@@ -112,7 +112,7 @@ function Index() {
               className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg"
             >
               I design <span className="text-foreground">brand systems</span> and edit{" "}
-              <span className="text-foreground">video that sells</span> — {PORTFOLIO.hero.intro}
+              <span className="text-foreground">video that sells</span> - {PORTFOLIO.hero.intro}
             </motion.p>
 
             <motion.div
@@ -216,13 +216,13 @@ function Index() {
               brand visuals that feel considered, and edits that hold attention past the first second.
             </p>
             <p>
-              I started with print and identity work — logos, brochures, packaging — where every millimetre of
+              I started with print and identity work - logos, brochures, packaging - where every millimetre of
               spacing shows. That discipline still shapes how I build social creatives, campaign banners and
               motion pieces today.
             </p>
             <p>
               Now I work across the full campaign: concept, design system, creatives and the video cutdowns
-              that carry it. Every project starts with the same question — how should this feel to look at?
+              that carry it. Every project starts with the same question - how should this feel to look at?
             </p>
           </div>
 
@@ -281,7 +281,7 @@ function Index() {
           Software that powers <span className="italic text-accent">my workflow.</span>
         </h2>
         <p className="mt-5 max-w-2xl text-muted-foreground">
-          From pixel-perfect vector work to video cuts and UI prototypes — these are the tools I live in every day.
+          From pixel-perfect vector work to video cuts and UI prototypes - these are the tools I live in every day.
         </p>
 
         <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
@@ -314,7 +314,7 @@ function Index() {
           Projects across <span className="italic text-accent">every surface</span> I design for.
         </h2>
         <p className="mt-5 max-w-2xl text-muted-foreground">
-          Brand systems, campaign creatives and video — each one shipped for a real brand.
+          Brand systems, campaign creatives and video - each one shipped for a real brand.
         </p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -333,7 +333,7 @@ function Index() {
                 <div className="aspect-[4/3] overflow-hidden border-b border-border">
                   <img
                     src={p.thumb}
-                    alt={`${p.title} — cover`}
+                    alt={`${p.title} - cover`}
                     loading={i < 3 ? "eager" : "lazy"}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -393,7 +393,7 @@ function Index() {
         </div>
       </section>
 
-      {/* JOURNEY — resume layout */}
+      {/* JOURNEY - resume layout */}
       <section id="journey" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
         <div className="dashed-line mb-10 h-px" />
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4 sm:flex sm:flex-wrap sm:items-end sm:justify-between">
@@ -505,7 +505,7 @@ function Index() {
         </h2>
         <p className="mt-5 max-w-2xl text-muted-foreground">
           Whether it's a fresh brand identity, a campaign that needs creatives, or a video series that needs
-          shaping — I'd love to hear what you're working on.
+          shaping - I'd love to hear what you're working on.
         </p>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -8,8 +8,8 @@ export const Route = createFileRoute("/about")({
   component: About,
   head: () => ({
     meta: [
-      { title: `About — ${PORTFOLIO.name.full}` },
-      { name: "description", content: `About ${PORTFOLIO.name.full} — ${PORTFOLIO.role.short.toLowerCase()} based in ${PORTFOLIO.location.city}, ${PORTFOLIO.location.country}, with experience at ${PORTFOLIO.experience[0]?.company ?? ""}.` },
+      { title: `About - ${PORTFOLIO.name.full}` },
+      { name: "description", content: `About ${PORTFOLIO.name.full} - ${PORTFOLIO.role.short.toLowerCase()} based in ${PORTFOLIO.location.city}, ${PORTFOLIO.location.country}, with experience at ${PORTFOLIO.experience[0]?.company ?? ""}.` },
     ],
   }),
 });

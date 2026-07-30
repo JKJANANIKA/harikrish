@@ -7,9 +7,9 @@ export const Route = createFileRoute("/works/wepix")({
   component: Wepix,
   head: () => ({
     meta: [
-      { title: "Wepix — Brand · Identity · Harikrishna" },
-      { name: "description", content: "Wepix — short-form reels and visual direction by Harikrishna." },
-      { property: "og:title", content: "Wepix — Project by Harikrishna" },
+      { title: "Wepix - Brand · Identity · Harikrishna" },
+      { name: "description", content: "Wepix - short-form reels and visual direction by Harikrishna." },
+      { property: "og:title", content: "Wepix - Project by Harikrishna" },
     ],
   }),
 });
@@ -63,7 +63,7 @@ function Wepix() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Vertical reels crafted for Wepix — pacing, type and motion tuned
+              Vertical reels crafted for Wepix - pacing, type and motion tuned
               for thumb-stopping social delivery.
             </p>
           </div>

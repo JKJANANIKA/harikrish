@@ -8,7 +8,7 @@ export const Route = createFileRoute("/contact")({
   component: Contact,
   head: () => ({
     meta: [
-      { title: `Contact — ${PORTFOLIO.name.full}` },
+      { title: `Contact - ${PORTFOLIO.name.full}` },
       { name: "description", content: `Get in touch with ${PORTFOLIO.name.full} for ${PORTFOLIO.role.short.toLowerCase()} projects.` },
     ],
   }),

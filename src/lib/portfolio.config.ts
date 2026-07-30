@@ -21,7 +21,7 @@ export const PORTFOLIO = {
     city: "Tiruppur",
     country: "IN",
     postcode: "641602",
-    full: "Tiruppur, IN — 641602",
+    full: "Tiruppur, IN - 641602",
     short: "Tiruppur, IN",
   },
 
@@ -49,9 +49,9 @@ export const PORTFOLIO = {
   },
 
   hero: {
-    tagline: "PORTFOLIO — 2026 / VOL. 01",
+    tagline: "PORTFOLIO - 2026 / VOL. 01",
     intro:
-      "5+ years crafting visual systems for brands — bridging design strategy, motion, and digital storytelling across campaigns that move.",
+      "5+ years crafting visual systems for brands - bridging design strategy, motion, and digital storytelling across campaigns that move.",
     disciplines: "GRAPHIC DESIGN · MOTION · BRAND IDENTITY",
     stats: [
       ["05+", "YEARS"],
@@ -63,7 +63,7 @@ export const PORTFOLIO = {
 
   about: {
     headline: "About me",
-    bio: "Creative graphic designer and video editor with {years} producing visual content for digital marketing and brand communication — fluent in Adobe Creative Suite, motion editing, and visual storytelling for fast-paced teams.",
+    bio: "Creative graphic designer and video editor with {years} producing visual content for digital marketing and brand communication - fluent in Adobe Creative Suite, motion editing, and visual storytelling for fast-paced teams.",
     years: "5+ years",
     imageAlt: "Harikrishna portrait",
   },
@@ -72,10 +72,10 @@ export const PORTFOLIO = {
     {
       company: "Wepix Digital Media",
       role: "Graphic Designer / Video Editor",
-      range: "2023 — 2026",
+      range: "2023 - 2026",
       bullets: [
         "Designed website banners, logos, and digital marketing creatives reinforcing brand identity across web and online campaigns.",
-        "Created social media creatives and video content for multiple brands — optimizing for Instagram, Facebook, and other channels.",
+        "Created social media creatives and video content for multiple brands - optimizing for Instagram, Facebook, and other channels.",
         "Produced and edited promotional videos and ad creatives used across paid social and digital marketing initiatives.",
         "Collaborated with the marketing team on visual assets for social and Google Ads, contributing to brand awareness and engagement.",
       ],
@@ -83,9 +83,9 @@ export const PORTFOLIO = {
     {
       company: "Spictex",
       role: "Graphic Designer",
-      range: "2021 — 2023",
+      range: "2021 - 2023",
       bullets: [
-        "Conceptualized branding materials — logos, brochures, social assets — using Photoshop, Illustrator, and CorelDraw.",
+        "Conceptualized branding materials - logos, brochures, social assets - using Photoshop, Illustrator, and CorelDraw.",
         "Collaborated cross-functionally on client-focused designs, increasing customer acquisition by ~15%.",
         "Led presentations and design reviews aligning creative strategy with marketing and business goals.",
         "Applied user-centered principles and responsive layouts that supported company growth and retention.",
@@ -100,8 +100,8 @@ export const PORTFOLIO = {
 
   education: {
     school: "Dr. N.G.P. Arts and Science College",
-    degree: "B.Com — Banking and Insurance",
-    range: "2016 — 2019",
+    degree: "B.Com - Banking and Insurance",
+    range: "2016 - 2019",
   },
 
   awards: [
