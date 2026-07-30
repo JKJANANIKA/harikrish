@@ -68,7 +68,7 @@ function Contact() {
         <a href={PORTFOLIO.social.linkedin} target="_blank" rel="noopener noreferrer" className="group block border border-border p-6 hover:bg-secondary/40 transition-colors">
           <div className="tag mb-3 flex items-center gap-2"><LinkedinIcon className="w-3 h-3" /> LINKEDIN</div>
           <div className="serif-display text-2xl md:text-4xl group-hover:italic transition-all flex items-center justify-between">
-            linkedin.com/in/hari-krishna-077132308
+            Hari Krishna
             <ArrowUpRight className="w-6 h-6 shrink-0" />
           </div>
         </a>

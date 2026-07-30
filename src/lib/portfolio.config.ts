@@ -133,7 +133,7 @@ export const CONTACT_LINKS = [
   {
     label: "LINKEDIN",
     href: PORTFOLIO.social.linkedin,
-    value: "linkedin.com/in/hari-krishna-077132308",
+    value: "Hari Krishna",
     icon: "Linkedin" as const,
   },
   {
