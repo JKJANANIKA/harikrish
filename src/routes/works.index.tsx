@@ -15,7 +15,7 @@ export const Route = createFileRoute("/works/")({
   component: Works,
   head: () => ({
     meta: [
-      { title: "Works — Harikrishna" },
+      { title: "Works - Harikrishna" },
       { name: "description", content: "Selected design and motion projects by Harikrishna across brand, social, and digital advertising." },
     ],
   }),
@@ -57,7 +57,7 @@ function Works() {
                   {p.thumb ? (
                     <img
                       src={p.thumb}
-                      alt={`${p.title} — cover`}
+                      alt={`${p.title} - cover`}
                       loading={i < 3 ? "eager" : "lazy"}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
@@ -77,7 +77,7 @@ function Works() {
         </div>
 
         <p className="tag mt-10 text-muted-foreground">
-          Full case studies available on request — reach out via <a href="/contact" className="underline hover:text-foreground">/contact</a>.
+          Full case studies available on request - reach out via <a href="/contact" className="underline hover:text-foreground">/contact</a>.
         </p>
       </div>
     </Frame>

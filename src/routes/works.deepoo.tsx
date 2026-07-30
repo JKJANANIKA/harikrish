@@ -12,9 +12,9 @@ export const Route = createFileRoute("/works/deepoo")({
   component: Deepoo,
   head: () => ({
     meta: [
-      { title: "Deepoo Designer — Identity · Design · Harikrishna" },
-      { name: "description", content: "Deepoo Designer — seasonal campaign banners and visual identity by Harikrishna." },
-      { property: "og:title", content: "Deepoo Designer — Project by Harikrishna" },
+      { title: "Deepoo Designer - Identity · Design · Harikrishna" },
+      { name: "description", content: "Deepoo Designer - seasonal campaign banners and visual identity by Harikrishna." },
+      { property: "og:title", content: "Deepoo Designer - Project by Harikrishna" },
       { property: "og:image", content: eidBanner },
     ],
   }),
@@ -70,7 +70,7 @@ function Deepoo() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Seasonal campaign banners for Deepoo Designer — blending traditional
+              Seasonal campaign banners for Deepoo Designer - blending traditional
               ethnic aesthetics with modern editorial layouts across festive
               moments and monthly drops.
             </p>
@@ -95,7 +95,7 @@ function Deepoo() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Deepoo Designer — ${ad.label}`}
+                alt={`Deepoo Designer - ${ad.label}`}
                 loading={i < 1 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />

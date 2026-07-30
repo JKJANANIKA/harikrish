@@ -10,9 +10,9 @@ export const Route = createFileRoute("/works/pearloze")({
   component: Pearloze,
   head: () => ({
     meta: [
-      { title: "Pearloze — Brand · Visual · Harikrishna" },
-      { name: "description", content: "Pearloze — campaign banners and visual direction by Harikrishna." },
-      { property: "og:title", content: "Pearloze — Project by Harikrishna" },
+      { title: "Pearloze - Brand · Visual · Harikrishna" },
+      { name: "description", content: "Pearloze - campaign banners and visual direction by Harikrishna." },
+      { property: "og:title", content: "Pearloze - Project by Harikrishna" },
       { property: "og:image", content: julyBanner },
     ],
   }),
@@ -71,7 +71,7 @@ function Pearloze() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Seasonal campaign banners crafted for Pearloze — pairing romantic
+              Seasonal campaign banners crafted for Pearloze - pairing romantic
               typography with mood-driven photography to drive engagement across
               web, social, and paid channels.
             </p>
@@ -96,7 +96,7 @@ function Pearloze() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Pearloze — ${ad.label}`}
+                alt={`Pearloze - ${ad.label}`}
                 loading={i < 1 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />

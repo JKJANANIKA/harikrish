@@ -18,9 +18,9 @@ export const Route = createFileRoute("/works/yazhili")({
   component: Yazhili,
   head: () => ({
     meta: [
-      { title: "Yazhili — Ad Creatives · Harikrishna" },
-      { name: "description", content: "Yazhili — banner ads, collection visuals and creative direction by Harikrishna." },
-      { property: "og:title", content: "Yazhili — Project by Harikrishna" },
+      { title: "Yazhili - Ad Creatives · Harikrishna" },
+      { name: "description", content: "Yazhili - banner ads, collection visuals and creative direction by Harikrishna." },
+      { property: "og:title", content: "Yazhili - Project by Harikrishna" },
       { property: "og:image", content: banner1 },
     ],
   }),
@@ -88,7 +88,7 @@ function Yazhili() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              A series of hero banners and collection ad creatives crafted for Yazhili —
+              A series of hero banners and collection ad creatives crafted for Yazhili -
               translating ethnic craftsmanship into modern digital storytelling across web,
               social, and paid campaigns.
             </p>
@@ -113,7 +113,7 @@ function Yazhili() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Yazhili — ${ad.label}`}
+                alt={`Yazhili - ${ad.label}`}
                 loading={i < 2 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />
@@ -147,7 +147,7 @@ function Yazhili() {
           <span className="hud-corner br" />
           <img
             src={current.src}
-            alt={`Yazhili — ${current.label}`}
+            alt={`Yazhili - ${current.label}`}
             className="w-full h-auto block border border-border"
           />
           <button

@@ -10,9 +10,9 @@ export const Route = createFileRoute("/works/pinkstories")({
   component: Pinkstories,
   head: () => ({
     meta: [
-      { title: "Pinkstories — Social · Creative · Harikrishna" },
-      { name: "description", content: "Pinkstories — campaign banners and visual direction by Harikrishna." },
-      { property: "og:title", content: "Pinkstories — Project by Harikrishna" },
+      { title: "Pinkstories - Social · Creative · Harikrishna" },
+      { name: "description", content: "Pinkstories - campaign banners and visual direction by Harikrishna." },
+      { property: "og:title", content: "Pinkstories - Project by Harikrishna" },
       { property: "og:image", content: shararaBanner },
     ],
   }),
@@ -72,7 +72,7 @@ function Pinkstories() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Social and campaign banners for Pinkstories — celebrating ethnic
+              Social and campaign banners for Pinkstories - celebrating ethnic
               wear with elegant typography, soft palettes, and editorial
               compositions across web and social channels.
             </p>
@@ -97,7 +97,7 @@ function Pinkstories() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Pinkstories — ${ad.label}`}
+                alt={`Pinkstories - ${ad.label}`}
                 loading={i < 1 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />

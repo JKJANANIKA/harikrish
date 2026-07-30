@@ -11,9 +11,9 @@ export const Route = createFileRoute("/works/lifa")({
   component: Lifa,
   head: () => ({
     meta: [
-      { title: "Lifa — Kidswear Creatives · Harikrishna" },
-      { name: "description", content: "Lifa — banner ads and seasonal kidswear creative direction by Harikrishna." },
-      { property: "og:title", content: "Lifa — Project by Harikrishna" },
+      { title: "Lifa - Kidswear Creatives · Harikrishna" },
+      { name: "description", content: "Lifa - banner ads and seasonal kidswear creative direction by Harikrishna." },
+      { property: "og:title", content: "Lifa - Project by Harikrishna" },
       { property: "og:image", content: summer },
     ],
   }),
@@ -73,7 +73,7 @@ function Lifa() {
           <div className="md:col-span-12 mt-4">
             <div className="tag mb-2">[ABOUT]</div>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              A vibrant set of seasonal hero banners designed for Lifa kidswear — playful
+              A vibrant set of seasonal hero banners designed for Lifa kidswear - playful
               typography, joyful color and lifestyle photography crafted for web and social
               campaigns.
             </p>
@@ -98,7 +98,7 @@ function Lifa() {
               <span className="hud-corner br" />
               <img
                 src={ad.src}
-                alt={`Lifa — ${ad.label}`}
+                alt={`Lifa - ${ad.label}`}
                 loading={i < 2 ? "eager" : "lazy"}
                 className="w-full h-auto block border border-border"
               />
