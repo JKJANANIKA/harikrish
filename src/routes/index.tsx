@@ -126,11 +126,11 @@ function Index() {
             className="relative mx-auto w-full max-w-md"
           >
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
-            <div className="glass-card relative flex min-h-[420px] items-end justify-center overflow-hidden rounded-3xl">
+            <div className="glass-card relative flex min-h-[520px] items-end justify-center overflow-hidden rounded-3xl pt-16">
               <img
                 src={portrait}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
-                className="max-h-[460px] w-full object-contain object-bottom"
+                className="max-h-[520px] w-full object-contain object-bottom"
                 loading="eager"
               />
             </div>
@@ -165,7 +165,7 @@ function Index() {
           </motion.div>
         </div>
 
-        <motion.div style={{ opacity: heroFade }} className="tag mt-20 text-center">
+        <motion.div style={{ opacity: heroFade }} className="tag mt-12 text-center">
           SCROLL TO EXPLORE ↓
         </motion.div>
       </section>
