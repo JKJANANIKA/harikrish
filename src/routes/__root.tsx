@@ -8,6 +8,7 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 
+import { PORTFOLIO } from "@/lib/portfolio.config";
 import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
@@ -44,16 +45,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Harikrishna - Graphic Designer & Video Editor" },
-      { name: "description", content: "Portfolio of Harikrishna - graphic designer and video editor with 5+ years of experience in brand, social, and motion." },
-      { property: "og:title", content: "Harikrishna - Graphic Designer & Video Editor" },
-      { property: "og:description", content: "Portfolio of Harikrishna - graphic designer and video editor with 5+ years of experience in brand, social, and motion." },
+      { title: PORTFOLIO.meta.siteTitle },
+      { name: "description", content: PORTFOLIO.meta.description },
+      { property: "og:title", content: PORTFOLIO.meta.siteTitle },
+      { property: "og:description", content: PORTFOLIO.meta.description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Harikrishna - Graphic Designer & Video Editor" },
-      { name: "twitter:description", content: "Portfolio of Harikrishna - graphic designer and video editor with 5+ years of experience in brand, social, and motion." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/eb174df7-f4d1-4523-8448-aad283dac9c0/id-preview-0c90474d--03df0e01-3e8b-4bac-a4c0-7b9f5ba68595.lovable.app-1778655688248.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/eb174df7-f4d1-4523-8448-aad283dac9c0/id-preview-0c90474d--03df0e01-3e8b-4bac-a4c0-7b9f5ba68595.lovable.app-1778655688248.png" },
+      { name: "twitter:title", content: PORTFOLIO.meta.siteTitle },
+      { name: "twitter:description", content: PORTFOLIO.meta.description },
+      { property: "og:image", content: PORTFOLIO.meta.ogImage },
+      { name: "twitter:image", content: PORTFOLIO.meta.ogImage },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
