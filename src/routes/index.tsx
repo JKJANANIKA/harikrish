@@ -8,13 +8,20 @@ import { TOOLS } from "@/components/ToolLogos";
 import portrait from "@/assets/krish3.png.asset.json";
 import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
 
-import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
-import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
-import deepooThumb from "@/assets/deepoo/eid_sale_banner.jpg";
-import pinkstoriesThumb from "@/assets/pinkstories/sharara_suit.jpg";
-import reviashThumb from "@/assets/reviash/aug_new_arrival.jpg";
-import wepixThumb from "@/assets/wepix/logo.jpg";
-import lifaThumb from "@/assets/lifa/summer_collection_banner.jpg";
+import yazhiliThumbAsset from "@/assets/yazhili/banner_1.jpg.asset.json";
+const yazhiliThumb = yazhiliThumbAsset.url;
+import pearlozeThumbAsset from "@/assets/pearloze/july_banner.jpg.asset.json";
+const pearlozeThumb = pearlozeThumbAsset.url;
+import deepooThumbAsset from "@/assets/deepoo/eid_sale_banner.jpg.asset.json";
+const deepooThumb = deepooThumbAsset.url;
+import pinkstoriesThumbAsset from "@/assets/pinkstories/sharara_suit.jpg.asset.json";
+const pinkstoriesThumb = pinkstoriesThumbAsset.url;
+import reviashThumbAsset from "@/assets/reviash/aug_new_arrival.jpg.asset.json";
+const reviashThumb = reviashThumbAsset.url;
+import wepixThumbAsset from "@/assets/wepix/logo.jpg.asset.json";
+const wepixThumb = wepixThumbAsset.url;
+import lifaThumbAsset from "@/assets/lifa/summer_collection_banner.jpg.asset.json";
+const lifaThumb = lifaThumbAsset.url;
 
 export const Route = createFileRoute("/")({
   component: Index,

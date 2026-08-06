@@ -3,8 +3,10 @@ import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowLeft } from "lucide-react";
 
-import julyBanner from "@/assets/pearloze/july_banner.jpg";
-import yearEndBanner from "@/assets/pearloze/year_end_sale_banner.jpg";
+import julyBannerAsset from "@/assets/pearloze/july_banner.jpg.asset.json";
+const julyBanner = julyBannerAsset.url;
+import yearEndBannerAsset from "@/assets/pearloze/year_end_sale_banner.jpg.asset.json";
+const yearEndBanner = yearEndBannerAsset.url;
 
 export const Route = createFileRoute("/works/pearloze")({
   component: Pearloze,
