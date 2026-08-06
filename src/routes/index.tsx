@@ -5,23 +5,16 @@ import { Frame } from "@/components/Frame";
 import { ArrowUpRight, Sparkles, Mail, Phone, MapPin, Download, Briefcase, GraduationCap } from "lucide-react";
 import { PORTFOLIO, CONTACT_LINKS } from "@/lib/portfolio.config";
 import { TOOLS } from "@/components/ToolLogos";
-import portrait from "@/assets/krish3.png.asset.json";
-import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
+import portrait from "@/assets/krish3.png";
+import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf";
 
-import yazhiliThumbAsset from "@/assets/yazhili/banner_1.jpg.asset.json";
-const yazhiliThumb = yazhiliThumbAsset.url;
-import pearlozeThumbAsset from "@/assets/pearloze/july_banner.jpg.asset.json";
-const pearlozeThumb = pearlozeThumbAsset.url;
-import deepooThumbAsset from "@/assets/deepoo/eid_sale_banner.jpg.asset.json";
-const deepooThumb = deepooThumbAsset.url;
-import pinkstoriesThumbAsset from "@/assets/pinkstories/sharara_suit.jpg.asset.json";
-const pinkstoriesThumb = pinkstoriesThumbAsset.url;
-import reviashThumbAsset from "@/assets/reviash/aug_new_arrival.jpg.asset.json";
-const reviashThumb = reviashThumbAsset.url;
-import wepixThumbAsset from "@/assets/wepix/logo.jpg.asset.json";
-const wepixThumb = wepixThumbAsset.url;
-import lifaThumbAsset from "@/assets/lifa/summer_collection_banner.jpg.asset.json";
-const lifaThumb = lifaThumbAsset.url;
+import yazhiliThumb from "@/assets/yazhili/banner_1.jpg";
+import pearlozeThumb from "@/assets/pearloze/july_banner.jpg";
+import deepooThumb from "@/assets/deepoo/eid_sale_banner.jpg";
+import pinkstoriesThumb from "@/assets/pinkstories/sharara_suit.jpg";
+import reviashThumb from "@/assets/reviash/aug_new_arrival.jpg";
+import wepixThumb from "@/assets/wepix/logo.jpg";
+import lifaThumb from "@/assets/lifa/summer_collection_banner.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -154,7 +147,7 @@ function Index() {
                 Hire me
               </a>
               <a
-                href={resumePdf.url}
+                href={resumePdf}
                 download
                 className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
               >
@@ -188,7 +181,7 @@ function Index() {
             <div className="glow-orb left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 opacity-70" />
             <div className="glass-card relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
               <img
-                src={portrait.url}
+                src={portrait}
                 alt={`${PORTFOLIO.name.full}, ${PORTFOLIO.role.short}`}
                 className="h-full w-full object-cover object-top"
                 loading="eager"
@@ -438,7 +431,7 @@ function Index() {
             </h2>
           </div>
           <a
-            href={resumePdf.url}
+            href={resumePdf}
             download="Hari_Krishna_Sr.Graphic_Designer.pdf"
             className="btn-glow inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-medium"
           >
@@ -569,7 +562,7 @@ function Index() {
             Hire me <ArrowUpRight className="h-4 w-4" />
           </a>
           <a
-            href={resumePdf.url}
+            href={resumePdf}
             download
             className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-colors hover:text-accent"
           >
