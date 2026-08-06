@@ -3,8 +3,10 @@ import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowLeft } from "lucide-react";
 
-import augBanner from "@/assets/reviash/aug_new_arrival.jpg";
-import newCollectionBanner from "@/assets/reviash/new_collection_banner.jpg";
+import augBannerAsset from "@/assets/reviash/aug_new_arrival.jpg.asset.json";
+const augBanner = augBannerAsset.url;
+import newCollectionBannerAsset from "@/assets/reviash/new_collection_banner.jpg.asset.json";
+const newCollectionBanner = newCollectionBannerAsset.url;
 
 export const Route = createFileRoute("/works/reviash")({
   component: Reviash,

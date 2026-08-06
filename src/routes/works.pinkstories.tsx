@@ -3,8 +3,10 @@ import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowLeft } from "lucide-react";
 
-import shararaBanner from "@/assets/pinkstories/sharara_suit.jpg";
-import pinkSaleBanner from "@/assets/pinkstories/pink_big_sale.jpg";
+import shararaBannerAsset from "@/assets/pinkstories/sharara_suit.jpg.asset.json";
+const shararaBanner = shararaBannerAsset.url;
+import pinkSaleBannerAsset from "@/assets/pinkstories/pink_big_sale.jpg.asset.json";
+const pinkSaleBanner = pinkSaleBannerAsset.url;
 
 export const Route = createFileRoute("/works/pinkstories")({
   component: Pinkstories,
