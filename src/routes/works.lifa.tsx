@@ -3,12 +3,9 @@ import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowLeft } from "lucide-react";
 
-import summerAsset from "@/assets/lifa/summer_collection_banner.jpg.asset.json";
-const summer = summerAsset.url;
-import unisexAsset from "@/assets/lifa/unisex_banner.jpg.asset.json";
-const unisex = unisexAsset.url;
-import boysAsset from "@/assets/lifa/kids_boy_banner.jpg.asset.json";
-const boys = boysAsset.url;
+import summer from "@/assets/lifa/summer_collection_banner.jpg";
+import unisex from "@/assets/lifa/unisex_banner.jpg";
+import boys from "@/assets/lifa/kids_boy_banner.jpg";
 
 export const Route = createFileRoute("/works/lifa")({
   component: Lifa,

@@ -3,14 +3,10 @@ import { motion } from "framer-motion";
 import { Frame } from "@/components/Frame";
 import { ArrowLeft } from "lucide-react";
 
-import eidBannerAsset from "@/assets/deepoo/eid_sale_banner.jpg.asset.json";
-const eidBanner = eidBannerAsset.url;
-import juneBannerAsset from "@/assets/deepoo/june_3rd_week_banner.jpg.asset.json";
-const juneBanner = juneBannerAsset.url;
-import mayBannerAsset from "@/assets/deepoo/may_3rd_banner.jpg.asset.json";
-const mayBanner = mayBannerAsset.url;
-import aprilBannerAsset from "@/assets/deepoo/april_offer_banner.jpg.asset.json";
-const aprilBanner = aprilBannerAsset.url;
+import eidBanner from "@/assets/deepoo/eid_sale_banner.jpg";
+import juneBanner from "@/assets/deepoo/june_3rd_week_banner.jpg";
+import mayBanner from "@/assets/deepoo/may_3rd_banner.jpg";
+import aprilBanner from "@/assets/deepoo/april_offer_banner.jpg";
 
 export const Route = createFileRoute("/works/deepoo")({
   component: Deepoo,

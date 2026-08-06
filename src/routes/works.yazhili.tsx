@@ -4,24 +4,15 @@ import { Frame } from "@/components/Frame";
 import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState } from "react";
 
-import banner1Asset from "@/assets/yazhili/banner_1.jpg.asset.json";
-const banner1 = banner1Asset.url;
-import banner2Asset from "@/assets/yazhili/banner_2.jpg.asset.json";
-const banner2 = banner2Asset.url;
-import maxiBannerAsset from "@/assets/yazhili/maxi_banner.jpg.asset.json";
-const maxiBanner = maxiBannerAsset.url;
-import col1Asset from "@/assets/yazhili/col_1.jpg.asset.json";
-const col1 = col1Asset.url;
-import col2Asset from "@/assets/yazhili/col_2.jpg.asset.json";
-const col2 = col2Asset.url;
-import col3Asset from "@/assets/yazhili/col_3.jpg.asset.json";
-const col3 = col3Asset.url;
-import col4Asset from "@/assets/yazhili/col_4.jpg.asset.json";
-const col4 = col4Asset.url;
-import col5Asset from "@/assets/yazhili/col_5.jpg.asset.json";
-const col5 = col5Asset.url;
-import col6Asset from "@/assets/yazhili/col_6.jpg.asset.json";
-const col6 = col6Asset.url;
+import banner1 from "@/assets/yazhili/banner_1.jpg";
+import banner2 from "@/assets/yazhili/banner_2.jpg";
+import maxiBanner from "@/assets/yazhili/maxi_banner.jpg";
+import col1 from "@/assets/yazhili/col_1.jpg";
+import col2 from "@/assets/yazhili/col_2.jpg";
+import col3 from "@/assets/yazhili/col_3.jpg";
+import col4 from "@/assets/yazhili/col_4.jpg";
+import col5 from "@/assets/yazhili/col_5.jpg";
+import col6 from "@/assets/yazhili/col_6.jpg";
 
 export const Route = createFileRoute("/works/yazhili")({
   component: Yazhili,

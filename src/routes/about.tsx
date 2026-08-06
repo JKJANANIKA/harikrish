@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 import { Download } from "lucide-react";
 import { Frame } from "@/components/Frame";
 import { PORTFOLIO } from "@/lib/portfolio.config";
-import hariAbout from "@/assets/krish3.png.asset.json";
-import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf.asset.json";
+import hariAbout from "@/assets/krish3.png";
+import resumePdf from "@/assets/Hari_Krishna_Sr.Graphic_Designer.pdf";
 
 export const Route = createFileRoute("/about")({
   component: About,
@@ -33,7 +33,7 @@ function About() {
         <div className="grid md:grid-cols-12 gap-10 mb-10 items-start">
           <div className="md:col-span-5">
             <img
-              src={hariAbout.url}
+              src={hariAbout}
               alt={PORTFOLIO.about.imageAlt}
               className="aspect-[4/5] w-full object-cover object-top border border-border"
             />
@@ -60,7 +60,7 @@ function About() {
             </motion.p>
             <div className="mt-8">
               <a
-                href={resumePdf.url}
+                href={resumePdf}
                 download
                 className="inline-flex items-center gap-2 border border-border px-6 py-3 text-sm font-medium transition-colors hover:border-foreground hover:text-accent"
               >
