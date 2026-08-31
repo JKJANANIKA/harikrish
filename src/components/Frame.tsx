@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 const NAV = [
   { to: "/", label: "Index" },
   { to: "/works", label: "Works" },
+  { to: "/archive", label: "Archive" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ];
