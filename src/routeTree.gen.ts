@@ -20,6 +20,7 @@ import { Route as WorksPinkstoriesRouteImport } from './routes/works.pinkstories
 import { Route as WorksPearlozeRouteImport } from './routes/works.pearloze'
 import { Route as WorksLifaRouteImport } from './routes/works.lifa'
 import { Route as WorksDeepooRouteImport } from './routes/works.deepoo'
+import { Route as WorksAllRouteImport } from './routes/works.all'
 
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
@@ -76,11 +77,17 @@ const WorksDeepooRoute = WorksDeepooRouteImport.update({
   path: '/works/deepoo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WorksAllRoute = WorksAllRouteImport.update({
+  id: '/works/all',
+  path: '/works/all',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
   '/works/lifa': typeof WorksLifaRoute
   '/works/pearloze': typeof WorksPearlozeRoute
@@ -94,6 +101,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
   '/works/lifa': typeof WorksLifaRoute
   '/works/pearloze': typeof WorksPearlozeRoute
@@ -108,6 +116,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
   '/works/lifa': typeof WorksLifaRoute
   '/works/pearloze': typeof WorksPearlozeRoute
@@ -123,6 +132,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/all'
     | '/works/deepoo'
     | '/works/lifa'
     | '/works/pearloze'
@@ -136,6 +146,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/all'
     | '/works/deepoo'
     | '/works/lifa'
     | '/works/pearloze'
@@ -149,6 +160,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/all'
     | '/works/deepoo'
     | '/works/lifa'
     | '/works/pearloze'
@@ -163,6 +175,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
+  WorksAllRoute: typeof WorksAllRoute
   WorksDeepooRoute: typeof WorksDeepooRoute
   WorksLifaRoute: typeof WorksLifaRoute
   WorksPearlozeRoute: typeof WorksPearlozeRoute
@@ -252,6 +265,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorksDeepooRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/works/all': {
+      id: '/works/all'
+      path: '/works/all'
+      fullPath: '/works/all'
+      preLoaderRoute: typeof WorksAllRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -259,6 +279,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
+  WorksAllRoute: WorksAllRoute,
   WorksDeepooRoute: WorksDeepooRoute,
   WorksLifaRoute: WorksLifaRoute,
   WorksPearlozeRoute: WorksPearlozeRoute,
