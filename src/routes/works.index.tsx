@@ -36,7 +36,17 @@ function Works() {
     <Frame>
       <div className="max-w-6xl mx-auto">
         <div className="tag mb-4">[INDEX / {String(PROJECTS.length).padStart(2, "0")} ITEMS]</div>
-        <h1 className="serif-display text-6xl md:text-8xl mb-16">Selected <span className="italic">works</span></h1>
+        <h1 className="serif-display text-6xl md:text-8xl mb-8">Selected <span className="italic">works</span></h1>
+
+        <a
+          href="/works/all"
+          className="group inline-flex items-center gap-3 border border-border rounded-sm px-5 py-3 mb-16 hover:bg-secondary/40 transition-colors"
+        >
+          <span className="tag">[ALL PROJECTS]</span>
+          <span className="serif-display text-xl">Browse the full archive by type</span>
+          <ArrowUpRight className="w-4 h-4 opacity-60 group-hover:opacity-100" />
+        </a>
+
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROJECTS.map((p, i) => {
