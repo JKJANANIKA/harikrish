@@ -33,6 +33,7 @@ import lUnisex from "@/assets/lifa/unisex_banner.jpg";
 import lBoys from "@/assets/lifa/kids_boy_banner.jpg";
 
 import wepixLogo from "@/assets/wepix/logo.jpg";
+import allProjectsCover from "@/assets/all-projects-cover.jpg";
 
 import wbFit1 from "@/assets/weblanks/every_fit_1.jpg";
 import wbFit2 from "@/assets/weblanks/every_fit_2.jpg";
