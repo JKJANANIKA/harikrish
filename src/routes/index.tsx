@@ -15,6 +15,8 @@ import pinkstoriesThumb from "@/assets/pinkstories/sharara_suit.jpg";
 import reviashThumb from "@/assets/reviash/aug_new_arrival.jpg";
 import wepixThumb from "@/assets/wepix/logo.jpg";
 import lifaThumb from "@/assets/lifa/summer_collection_banner.jpg";
+import weblanksThumb from "@/assets/weblanks/every_fit_2.jpg";
+import allProjectsThumb from "@/assets/all-projects-cover.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -42,6 +44,8 @@ const PROJECTS = [
   { id: "05", title: "Pinkstories", cat: "Social · Creative", year: "2023", href: "/works/pinkstories", thumb: pinkstoriesThumb, blurb: "Product-led social creatives with a consistent, elegant ethnic-wear visual language." },
   { id: "06", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb, blurb: "New-arrival campaigns and digital brand assets for a growing fashion label." },
   { id: "07", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb, blurb: "Playful kidswear campaign banners tuned for seasonal collection launches." },
+  { id: "08", title: "WeBlanks", cat: "Campaign · Social", year: "2024", href: "/works/weblanks", thumb: weblanksThumb, blurb: "Carousel campaign and crew-neck product creatives built for social-first launches." },
+  { id: "09", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb, blurb: "The complete archive - every banner, collection visual, reel and identity piece in one place." },
 ] as const;
 
 const SKILL_GROUPS = [
