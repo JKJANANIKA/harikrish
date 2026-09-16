@@ -34,6 +34,16 @@ import lBoys from "@/assets/lifa/kids_boy_banner.jpg";
 
 import wepixLogo from "@/assets/wepix/logo.jpg";
 
+import wbFit1 from "@/assets/weblanks/every_fit_1.jpg";
+import wbFit2 from "@/assets/weblanks/every_fit_2.jpg";
+import wbFit3 from "@/assets/weblanks/every_fit_3.jpg";
+import wbFit4 from "@/assets/weblanks/every_fit_4.jpg";
+import wbBeige from "@/assets/weblanks/crew_neck_beige.jpg";
+import wbLavender from "@/assets/weblanks/crew_neck_lavender.jpg";
+import wbWhiteBlue from "@/assets/weblanks/crew_neck_white_blue.jpg";
+import wbRed from "@/assets/weblanks/crew_neck_red.jpg";
+import wbMaroonBlack from "@/assets/weblanks/crew_neck_maroon_black.jpg";
+
 export const Route = createFileRoute("/works/all")({
   component: AllProjects,
   head: () => ({
@@ -76,6 +86,15 @@ const BANNERS: Img[] = [
   { src: lSummer, label: "Summer Collections", brand: "Lifa", href: "/works/lifa" },
   { src: lUnisex, label: "Made for Every Adventure", brand: "Lifa", href: "/works/lifa" },
   { src: lBoys, label: "Tiny Trendsetters / Boys", brand: "Lifa", href: "/works/lifa" },
+  { src: wbFit2, label: "Every Fit. Your Way. / 01", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbFit1, label: "Every Fit. Your Way. / 02", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbFit3, label: "Every Fit. Your Way. / 03", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbFit4, label: "Every Fit. Your Way. / 04", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbBeige, label: "Crew Neck / Beige", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbLavender, label: "Crew Neck / Lavender", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbWhiteBlue, label: "Crew Neck / White, Royal Blue", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbRed, label: "Crew Neck / Red", brand: "WeBlanks", href: "/works/weblanks" },
+  { src: wbMaroonBlack, label: "Crew Neck / Maroon, Black", brand: "WeBlanks", href: "/works/weblanks" },
 ];
 
 const COLLECTIONS: Img[] = [
