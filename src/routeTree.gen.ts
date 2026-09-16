@@ -15,6 +15,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as WorksIndexRouteImport } from './routes/works.index'
 import { Route as WorksYazhiliRouteImport } from './routes/works.yazhili'
 import { Route as WorksWepixRouteImport } from './routes/works.wepix'
+import { Route as WorksWeblanksRouteImport } from './routes/works.weblanks'
 import { Route as WorksReviashRouteImport } from './routes/works.reviash'
 import { Route as WorksPinkstoriesRouteImport } from './routes/works.pinkstories'
 import { Route as WorksPearlozeRouteImport } from './routes/works.pearloze'
@@ -50,6 +51,11 @@ const WorksYazhiliRoute = WorksYazhiliRouteImport.update({
 const WorksWepixRoute = WorksWepixRouteImport.update({
   id: '/works/wepix',
   path: '/works/wepix',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksWeblanksRoute = WorksWeblanksRouteImport.update({
+  id: '/works/weblanks',
+  path: '/works/weblanks',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksReviashRoute = WorksReviashRouteImport.update({
@@ -93,6 +99,7 @@ export interface FileRoutesByFullPath {
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
   '/works/': typeof WorksIndexRoute
@@ -107,6 +114,7 @@ export interface FileRoutesByTo {
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
   '/works': typeof WorksIndexRoute
@@ -122,6 +130,7 @@ export interface FileRoutesById {
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
   '/works/': typeof WorksIndexRoute
@@ -138,6 +147,7 @@ export interface FileRouteTypes {
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
     | '/works/'
@@ -152,6 +162,7 @@ export interface FileRouteTypes {
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
     | '/works'
@@ -166,6 +177,7 @@ export interface FileRouteTypes {
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
     | '/works/'
@@ -181,6 +193,7 @@ export interface RootRouteChildren {
   WorksPearlozeRoute: typeof WorksPearlozeRoute
   WorksPinkstoriesRoute: typeof WorksPinkstoriesRoute
   WorksReviashRoute: typeof WorksReviashRoute
+  WorksWeblanksRoute: typeof WorksWeblanksRoute
   WorksWepixRoute: typeof WorksWepixRoute
   WorksYazhiliRoute: typeof WorksYazhiliRoute
   WorksIndexRoute: typeof WorksIndexRoute
@@ -228,6 +241,13 @@ declare module '@tanstack/react-router' {
       path: '/works/wepix'
       fullPath: '/works/wepix'
       preLoaderRoute: typeof WorksWepixRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/weblanks': {
+      id: '/works/weblanks'
+      path: '/works/weblanks'
+      fullPath: '/works/weblanks'
+      preLoaderRoute: typeof WorksWeblanksRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/works/reviash': {
@@ -285,6 +305,7 @@ const rootRouteChildren: RootRouteChildren = {
   WorksPearlozeRoute: WorksPearlozeRoute,
   WorksPinkstoriesRoute: WorksPinkstoriesRoute,
   WorksReviashRoute: WorksReviashRoute,
+  WorksWeblanksRoute: WorksWeblanksRoute,
   WorksWepixRoute: WorksWepixRoute,
   WorksYazhiliRoute: WorksYazhiliRoute,
   WorksIndexRoute: WorksIndexRoute,
