@@ -233,10 +233,22 @@ function AllProjects() {
         <h1 className="serif-display text-6xl md:text-8xl mb-6">
           All <span className="italic">projects</span>
         </h1>
+
+        <div className="border border-border bg-secondary overflow-hidden mb-8">
+          <img
+            src={allProjectsCover}
+            alt="All projects - archive cover collage"
+            width={1200}
+            height={912}
+            className="w-full h-auto object-cover"
+          />
+        </div>
+
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mb-10">
           Every piece across all clients, grouped by the type of work - videos and reels, campaign banners,
           collection visuals and brand identity.
         </p>
+
 
         <div className="flex flex-wrap gap-2 mb-16">
           {CATEGORIES.map((c) => (
