@@ -24,6 +24,7 @@ export const Route = createFileRoute("/works/")({
 });
 
 const PROJECTS: { id: string; title: string; cat: string; year: string; href: string; thumb?: string }[] = [
+  { id: "00", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb },
   { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb },
   { id: "02", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb },
   { id: "03", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb },
@@ -32,7 +33,6 @@ const PROJECTS: { id: string; title: string; cat: string; year: string; href: st
   { id: "06", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb },
   { id: "07", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb },
   { id: "08", title: "WeBlanks", cat: "Campaign · Social", year: "2024", href: "/works/weblanks", thumb: weblanksThumb },
-  { id: "09", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb },
 ];
 
 function Works() {

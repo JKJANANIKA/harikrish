@@ -37,6 +37,7 @@ export const Route = createFileRoute("/")({
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const PROJECTS = [
+  { id: "00", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb, blurb: "The complete archive - every banner, collection visual, reel and identity piece in one place." },
   { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system - logo, colour, and campaign toolkit for a digital media studio." },
   { id: "02", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb, blurb: "Seasonal ad creatives and web banners built for high-velocity performance campaigns." },
   { id: "03", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb, blurb: "Editorial fashion visuals and monthly campaign artwork across social and web." },
@@ -45,7 +46,6 @@ const PROJECTS = [
   { id: "06", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb, blurb: "New-arrival campaigns and digital brand assets for a growing fashion label." },
   { id: "07", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb, blurb: "Playful kidswear campaign banners tuned for seasonal collection launches." },
   { id: "08", title: "WeBlanks", cat: "Campaign · Social", year: "2024", href: "/works/weblanks", thumb: weblanksThumb, blurb: "Carousel campaign and crew-neck product creatives built for social-first launches." },
-  { id: "09", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb, blurb: "The complete archive - every banner, collection visual, reel and identity piece in one place." },
 ] as const;
 
 const SKILL_GROUPS = [
