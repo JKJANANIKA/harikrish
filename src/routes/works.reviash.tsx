@@ -13,7 +13,9 @@ export const Route = createFileRoute("/works/reviash")({
       { title: "Reviash - Brand · Digital · Harikrishna" },
       { name: "description", content: "Reviash - campaign banners and visual direction by Harikrishna." },
       { property: "og:title", content: "Reviash - Project by Harikrishna" },
-      { property: "og:image", content: augBanner },
+      { property: "og:description", content: "Reviash - campaign banners and visual direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

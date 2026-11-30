@@ -19,6 +19,10 @@ export const Route = createFileRoute("/works/")({
     meta: [
       { title: "Works - Harikrishna" },
       { name: "description", content: "Selected design and motion projects by Harikrishna across brand, social, and digital advertising." },
+      { property: "og:title", content: "Works - Harikrishna" },
+      { property: "og:description", content: "Selected design and motion projects by Harikrishna across brand, social, and digital advertising." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

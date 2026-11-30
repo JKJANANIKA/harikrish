@@ -15,7 +15,9 @@ export const Route = createFileRoute("/works/deepoo")({
       { title: "Deepoo Designer - Identity · Design · Harikrishna" },
       { name: "description", content: "Deepoo Designer - seasonal campaign banners and visual identity by Harikrishna." },
       { property: "og:title", content: "Deepoo Designer - Project by Harikrishna" },
-      { property: "og:image", content: eidBanner },
+      { property: "og:description", content: "Deepoo Designer - seasonal campaign banners and visual identity by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

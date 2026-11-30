@@ -10,6 +10,10 @@ export const Route = createFileRoute("/contact")({
     meta: [
       { title: `Contact - ${PORTFOLIO.name.full}` },
       { name: "description", content: `Get in touch with ${PORTFOLIO.name.full} for ${PORTFOLIO.role.short.toLowerCase()} projects.` },
+      { property: "og:title", content: `Contact - ${PORTFOLIO.name.full}` },
+      { property: "og:description", content: `Get in touch with ${PORTFOLIO.name.full} for ${PORTFOLIO.role.short.toLowerCase()} projects.` },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

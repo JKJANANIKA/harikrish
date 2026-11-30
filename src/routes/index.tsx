@@ -28,8 +28,6 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: PORTFOLIO.meta.description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:image", content: PORTFOLIO.meta.ogImage },
-      { name: "twitter:image", content: PORTFOLIO.meta.ogImage },
     ],
   }),
 });

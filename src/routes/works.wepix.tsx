@@ -10,6 +10,9 @@ export const Route = createFileRoute("/works/wepix")({
       { title: "Wepix - Brand · Identity · Harikrishna" },
       { name: "description", content: "Wepix - short-form reels and visual direction by Harikrishna." },
       { property: "og:title", content: "Wepix - Project by Harikrishna" },
+      { property: "og:description", content: "Wepix - short-form reels and visual direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

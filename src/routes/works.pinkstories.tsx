@@ -13,7 +13,9 @@ export const Route = createFileRoute("/works/pinkstories")({
       { title: "Pinkstories - Social · Creative · Harikrishna" },
       { name: "description", content: "Pinkstories - campaign banners and visual direction by Harikrishna." },
       { property: "og:title", content: "Pinkstories - Project by Harikrishna" },
-      { property: "og:image", content: shararaBanner },
+      { property: "og:description", content: "Pinkstories - campaign banners and visual direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

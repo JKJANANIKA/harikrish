@@ -20,7 +20,9 @@ export const Route = createFileRoute("/works/weblanks")({
       { title: "WeBlanks - Campaign · Social · Harikrishna" },
       { name: "description", content: "WeBlanks - social campaign carousels and product creatives by Harikrishna." },
       { property: "og:title", content: "WeBlanks - Project by Harikrishna" },
-      { property: "og:image", content: everyFit2 },
+      { property: "og:description", content: "WeBlanks - social campaign carousels and product creatives by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

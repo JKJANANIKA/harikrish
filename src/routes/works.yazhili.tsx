@@ -21,7 +21,9 @@ export const Route = createFileRoute("/works/yazhili")({
       { title: "Yazhili - Ad Creatives · Harikrishna" },
       { name: "description", content: "Yazhili - banner ads, collection visuals and creative direction by Harikrishna." },
       { property: "og:title", content: "Yazhili - Project by Harikrishna" },
-      { property: "og:image", content: banner1 },
+      { property: "og:description", content: "Yazhili - banner ads, collection visuals and creative direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

@@ -23,14 +23,16 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="serif-display text-3xl">Page didn't load</h1>
-        <p className="tag mt-4 text-muted-foreground">{error.message}</p>
+        <p className="tag mt-4 text-muted-foreground">
+          {error instanceof Error ? error.message : String(error)}
+        </p>
         <button
           onClick={() => { router.invalidate(); reset(); }}
           className="tag bracket mt-6 hover:text-foreground"
@@ -53,8 +55,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: PORTFOLIO.meta.siteTitle },
       { name: "twitter:description", content: PORTFOLIO.meta.description },
-      { property: "og:image", content: PORTFOLIO.meta.ogImage },
-      { name: "twitter:image", content: PORTFOLIO.meta.ogImage },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

@@ -12,6 +12,10 @@ export const Route = createFileRoute("/about")({
     meta: [
       { title: `About - ${PORTFOLIO.name.full}` },
       { name: "description", content: `About ${PORTFOLIO.name.full} - ${PORTFOLIO.role.short.toLowerCase()} based in ${PORTFOLIO.location.city}, ${PORTFOLIO.location.country}, with experience at ${PORTFOLIO.experience[0]?.company ?? ""}.` },
+      { property: "og:title", content: `About - ${PORTFOLIO.name.full}` },
+      { property: "og:description", content: `About ${PORTFOLIO.name.full} - ${PORTFOLIO.role.short.toLowerCase()} based in ${PORTFOLIO.location.city}, ${PORTFOLIO.location.country}, with experience at ${PORTFOLIO.experience[0]?.company ?? ""}.` },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

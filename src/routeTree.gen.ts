@@ -9,23 +9,23 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as WorksIndexRouteImport } from './routes/works.index'
-import { Route as WorksYazhiliRouteImport } from './routes/works.yazhili'
-import { Route as WorksWepixRouteImport } from './routes/works.wepix'
-import { Route as WorksWeblanksRouteImport } from './routes/works.weblanks'
-import { Route as WorksReviashRouteImport } from './routes/works.reviash'
-import { Route as WorksPinkstoriesRouteImport } from './routes/works.pinkstories'
-import { Route as WorksPearlozeRouteImport } from './routes/works.pearloze'
-import { Route as WorksLifaRouteImport } from './routes/works.lifa'
-import { Route as WorksDeepooRouteImport } from './routes/works.deepoo'
 import { Route as WorksAllRouteImport } from './routes/works.all'
+import { Route as WorksDeepooRouteImport } from './routes/works.deepoo'
+import { Route as WorksLifaRouteImport } from './routes/works.lifa'
+import { Route as WorksPearlozeRouteImport } from './routes/works.pearloze'
+import { Route as WorksPinkstoriesRouteImport } from './routes/works.pinkstories'
+import { Route as WorksReviashRouteImport } from './routes/works.reviash'
+import { Route as WorksWeblanksRouteImport } from './routes/works.weblanks'
+import { Route as WorksWepixRouteImport } from './routes/works.wepix'
+import { Route as WorksYazhiliRouteImport } from './routes/works.yazhili'
 
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -33,9 +33,9 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksIndexRoute = WorksIndexRouteImport.update({
@@ -43,39 +43,9 @@ const WorksIndexRoute = WorksIndexRouteImport.update({
   path: '/works/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorksYazhiliRoute = WorksYazhiliRouteImport.update({
-  id: '/works/yazhili',
-  path: '/works/yazhili',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksWepixRoute = WorksWepixRouteImport.update({
-  id: '/works/wepix',
-  path: '/works/wepix',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksWeblanksRoute = WorksWeblanksRouteImport.update({
-  id: '/works/weblanks',
-  path: '/works/weblanks',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksReviashRoute = WorksReviashRouteImport.update({
-  id: '/works/reviash',
-  path: '/works/reviash',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksPinkstoriesRoute = WorksPinkstoriesRouteImport.update({
-  id: '/works/pinkstories',
-  path: '/works/pinkstories',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksPearlozeRoute = WorksPearlozeRouteImport.update({
-  id: '/works/pearloze',
-  path: '/works/pearloze',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const WorksLifaRoute = WorksLifaRouteImport.update({
-  id: '/works/lifa',
-  path: '/works/lifa',
+const WorksAllRoute = WorksAllRouteImport.update({
+  id: '/works/all',
+  path: '/works/all',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksDeepooRoute = WorksDeepooRouteImport.update({
@@ -83,9 +53,39 @@ const WorksDeepooRoute = WorksDeepooRouteImport.update({
   path: '/works/deepoo',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorksAllRoute = WorksAllRouteImport.update({
-  id: '/works/all',
-  path: '/works/all',
+const WorksLifaRoute = WorksLifaRouteImport.update({
+  id: '/works/lifa',
+  path: '/works/lifa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksPearlozeRoute = WorksPearlozeRouteImport.update({
+  id: '/works/pearloze',
+  path: '/works/pearloze',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksPinkstoriesRoute = WorksPinkstoriesRouteImport.update({
+  id: '/works/pinkstories',
+  path: '/works/pinkstories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksReviashRoute = WorksReviashRouteImport.update({
+  id: '/works/reviash',
+  path: '/works/reviash',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksWeblanksRoute = WorksWeblanksRouteImport.update({
+  id: '/works/weblanks',
+  path: '/works/weblanks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksWepixRoute = WorksWepixRouteImport.update({
+  id: '/works/wepix',
+  path: '/works/wepix',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksYazhiliRoute = WorksYazhiliRouteImport.update({
+  id: '/works/yazhili',
+  path: '/works/yazhili',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -201,11 +201,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -215,11 +215,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/works/': {
@@ -229,53 +229,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorksIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/works/yazhili': {
-      id: '/works/yazhili'
-      path: '/works/yazhili'
-      fullPath: '/works/yazhili'
-      preLoaderRoute: typeof WorksYazhiliRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/wepix': {
-      id: '/works/wepix'
-      path: '/works/wepix'
-      fullPath: '/works/wepix'
-      preLoaderRoute: typeof WorksWepixRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/weblanks': {
-      id: '/works/weblanks'
-      path: '/works/weblanks'
-      fullPath: '/works/weblanks'
-      preLoaderRoute: typeof WorksWeblanksRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/reviash': {
-      id: '/works/reviash'
-      path: '/works/reviash'
-      fullPath: '/works/reviash'
-      preLoaderRoute: typeof WorksReviashRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/pinkstories': {
-      id: '/works/pinkstories'
-      path: '/works/pinkstories'
-      fullPath: '/works/pinkstories'
-      preLoaderRoute: typeof WorksPinkstoriesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/pearloze': {
-      id: '/works/pearloze'
-      path: '/works/pearloze'
-      fullPath: '/works/pearloze'
-      preLoaderRoute: typeof WorksPearlozeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/works/lifa': {
-      id: '/works/lifa'
-      path: '/works/lifa'
-      fullPath: '/works/lifa'
-      preLoaderRoute: typeof WorksLifaRouteImport
+    '/works/all': {
+      id: '/works/all'
+      path: '/works/all'
+      fullPath: '/works/all'
+      preLoaderRoute: typeof WorksAllRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/works/deepoo': {
@@ -285,11 +243,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorksDeepooRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/works/all': {
-      id: '/works/all'
-      path: '/works/all'
-      fullPath: '/works/all'
-      preLoaderRoute: typeof WorksAllRouteImport
+    '/works/lifa': {
+      id: '/works/lifa'
+      path: '/works/lifa'
+      fullPath: '/works/lifa'
+      preLoaderRoute: typeof WorksLifaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/pearloze': {
+      id: '/works/pearloze'
+      path: '/works/pearloze'
+      fullPath: '/works/pearloze'
+      preLoaderRoute: typeof WorksPearlozeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/pinkstories': {
+      id: '/works/pinkstories'
+      path: '/works/pinkstories'
+      fullPath: '/works/pinkstories'
+      preLoaderRoute: typeof WorksPinkstoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/reviash': {
+      id: '/works/reviash'
+      path: '/works/reviash'
+      fullPath: '/works/reviash'
+      preLoaderRoute: typeof WorksReviashRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/weblanks': {
+      id: '/works/weblanks'
+      path: '/works/weblanks'
+      fullPath: '/works/weblanks'
+      preLoaderRoute: typeof WorksWeblanksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/wepix': {
+      id: '/works/wepix'
+      path: '/works/wepix'
+      fullPath: '/works/wepix'
+      preLoaderRoute: typeof WorksWepixRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/yazhili': {
+      id: '/works/yazhili'
+      path: '/works/yazhili'
+      fullPath: '/works/yazhili'
+      preLoaderRoute: typeof WorksYazhiliRouteImport
       parentRoute: typeof rootRouteImport
     }
   }

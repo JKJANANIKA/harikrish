@@ -13,7 +13,9 @@ export const Route = createFileRoute("/works/pearloze")({
       { title: "Pearloze - Brand · Visual · Harikrishna" },
       { name: "description", content: "Pearloze - campaign banners and visual direction by Harikrishna." },
       { property: "og:title", content: "Pearloze - Project by Harikrishna" },
-      { property: "og:image", content: julyBanner },
+      { property: "og:description", content: "Pearloze - campaign banners and visual direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });

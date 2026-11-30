@@ -14,7 +14,9 @@ export const Route = createFileRoute("/works/lifa")({
       { title: "Lifa - Kidswear Creatives · Harikrishna" },
       { name: "description", content: "Lifa - banner ads and seasonal kidswear creative direction by Harikrishna." },
       { property: "og:title", content: "Lifa - Project by Harikrishna" },
-      { property: "og:image", content: summer },
+      { property: "og:description", content: "Lifa - banner ads and seasonal kidswear creative direction by Harikrishna." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
 });
