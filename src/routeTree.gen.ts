@@ -13,12 +13,17 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as WorksIndexRouteImport } from './routes/works.index'
+import { Route as WorksAiVideosRouteImport } from './routes/works.ai-videos'
 import { Route as WorksAllRouteImport } from './routes/works.all'
 import { Route as WorksDeepooRouteImport } from './routes/works.deepoo'
+import { Route as WorksGraphicsRouteImport } from './routes/works.graphics'
 import { Route as WorksLifaRouteImport } from './routes/works.lifa'
+import { Route as WorksLogosRouteImport } from './routes/works.logos'
 import { Route as WorksPearlozeRouteImport } from './routes/works.pearloze'
 import { Route as WorksPinkstoriesRouteImport } from './routes/works.pinkstories'
 import { Route as WorksReviashRouteImport } from './routes/works.reviash'
+import { Route as WorksThumbnailRouteImport } from './routes/works.thumbnail'
+import { Route as WorksVideoEditingRouteImport } from './routes/works.video-editing'
 import { Route as WorksWeblanksRouteImport } from './routes/works.weblanks'
 import { Route as WorksWepixRouteImport } from './routes/works.wepix'
 import { Route as WorksYazhiliRouteImport } from './routes/works.yazhili'
@@ -43,6 +48,11 @@ const WorksIndexRoute = WorksIndexRouteImport.update({
   path: '/works/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WorksAiVideosRoute = WorksAiVideosRouteImport.update({
+  id: '/works/ai-videos',
+  path: '/works/ai-videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WorksAllRoute = WorksAllRouteImport.update({
   id: '/works/all',
   path: '/works/all',
@@ -53,9 +63,19 @@ const WorksDeepooRoute = WorksDeepooRouteImport.update({
   path: '/works/deepoo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WorksGraphicsRoute = WorksGraphicsRouteImport.update({
+  id: '/works/graphics',
+  path: '/works/graphics',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WorksLifaRoute = WorksLifaRouteImport.update({
   id: '/works/lifa',
   path: '/works/lifa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksLogosRoute = WorksLogosRouteImport.update({
+  id: '/works/logos',
+  path: '/works/logos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksPearlozeRoute = WorksPearlozeRouteImport.update({
@@ -71,6 +91,16 @@ const WorksPinkstoriesRoute = WorksPinkstoriesRouteImport.update({
 const WorksReviashRoute = WorksReviashRouteImport.update({
   id: '/works/reviash',
   path: '/works/reviash',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksThumbnailRoute = WorksThumbnailRouteImport.update({
+  id: '/works/thumbnail',
+  path: '/works/thumbnail',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorksVideoEditingRoute = WorksVideoEditingRouteImport.update({
+  id: '/works/video-editing',
+  path: '/works/video-editing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorksWeblanksRoute = WorksWeblanksRouteImport.update({
@@ -93,12 +123,17 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/ai-videos': typeof WorksAiVideosRoute
   '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
+  '/works/graphics': typeof WorksGraphicsRoute
   '/works/lifa': typeof WorksLifaRoute
+  '/works/logos': typeof WorksLogosRoute
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/thumbnail': typeof WorksThumbnailRoute
+  '/works/video-editing': typeof WorksVideoEditingRoute
   '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
@@ -108,12 +143,17 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/ai-videos': typeof WorksAiVideosRoute
   '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
+  '/works/graphics': typeof WorksGraphicsRoute
   '/works/lifa': typeof WorksLifaRoute
+  '/works/logos': typeof WorksLogosRoute
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/thumbnail': typeof WorksThumbnailRoute
+  '/works/video-editing': typeof WorksVideoEditingRoute
   '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
@@ -124,12 +164,17 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/works/ai-videos': typeof WorksAiVideosRoute
   '/works/all': typeof WorksAllRoute
   '/works/deepoo': typeof WorksDeepooRoute
+  '/works/graphics': typeof WorksGraphicsRoute
   '/works/lifa': typeof WorksLifaRoute
+  '/works/logos': typeof WorksLogosRoute
   '/works/pearloze': typeof WorksPearlozeRoute
   '/works/pinkstories': typeof WorksPinkstoriesRoute
   '/works/reviash': typeof WorksReviashRoute
+  '/works/thumbnail': typeof WorksThumbnailRoute
+  '/works/video-editing': typeof WorksVideoEditingRoute
   '/works/weblanks': typeof WorksWeblanksRoute
   '/works/wepix': typeof WorksWepixRoute
   '/works/yazhili': typeof WorksYazhiliRoute
@@ -141,12 +186,17 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/ai-videos'
     | '/works/all'
     | '/works/deepoo'
+    | '/works/graphics'
     | '/works/lifa'
+    | '/works/logos'
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/thumbnail'
+    | '/works/video-editing'
     | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
@@ -156,12 +206,17 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/ai-videos'
     | '/works/all'
     | '/works/deepoo'
+    | '/works/graphics'
     | '/works/lifa'
+    | '/works/logos'
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/thumbnail'
+    | '/works/video-editing'
     | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
@@ -171,12 +226,17 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/works/ai-videos'
     | '/works/all'
     | '/works/deepoo'
+    | '/works/graphics'
     | '/works/lifa'
+    | '/works/logos'
     | '/works/pearloze'
     | '/works/pinkstories'
     | '/works/reviash'
+    | '/works/thumbnail'
+    | '/works/video-editing'
     | '/works/weblanks'
     | '/works/wepix'
     | '/works/yazhili'
@@ -187,12 +247,17 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
+  WorksAiVideosRoute: typeof WorksAiVideosRoute
   WorksAllRoute: typeof WorksAllRoute
   WorksDeepooRoute: typeof WorksDeepooRoute
+  WorksGraphicsRoute: typeof WorksGraphicsRoute
   WorksLifaRoute: typeof WorksLifaRoute
+  WorksLogosRoute: typeof WorksLogosRoute
   WorksPearlozeRoute: typeof WorksPearlozeRoute
   WorksPinkstoriesRoute: typeof WorksPinkstoriesRoute
   WorksReviashRoute: typeof WorksReviashRoute
+  WorksThumbnailRoute: typeof WorksThumbnailRoute
+  WorksVideoEditingRoute: typeof WorksVideoEditingRoute
   WorksWeblanksRoute: typeof WorksWeblanksRoute
   WorksWepixRoute: typeof WorksWepixRoute
   WorksYazhiliRoute: typeof WorksYazhiliRoute
@@ -229,6 +294,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorksIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/works/ai-videos': {
+      id: '/works/ai-videos'
+      path: '/works/ai-videos'
+      fullPath: '/works/ai-videos'
+      preLoaderRoute: typeof WorksAiVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/works/all': {
       id: '/works/all'
       path: '/works/all'
@@ -243,11 +315,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorksDeepooRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/works/graphics': {
+      id: '/works/graphics'
+      path: '/works/graphics'
+      fullPath: '/works/graphics'
+      preLoaderRoute: typeof WorksGraphicsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/works/lifa': {
       id: '/works/lifa'
       path: '/works/lifa'
       fullPath: '/works/lifa'
       preLoaderRoute: typeof WorksLifaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/logos': {
+      id: '/works/logos'
+      path: '/works/logos'
+      fullPath: '/works/logos'
+      preLoaderRoute: typeof WorksLogosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/works/pearloze': {
@@ -269,6 +355,20 @@ declare module '@tanstack/react-router' {
       path: '/works/reviash'
       fullPath: '/works/reviash'
       preLoaderRoute: typeof WorksReviashRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/thumbnail': {
+      id: '/works/thumbnail'
+      path: '/works/thumbnail'
+      fullPath: '/works/thumbnail'
+      preLoaderRoute: typeof WorksThumbnailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/works/video-editing': {
+      id: '/works/video-editing'
+      path: '/works/video-editing'
+      fullPath: '/works/video-editing'
+      preLoaderRoute: typeof WorksVideoEditingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/works/weblanks': {
@@ -299,12 +399,17 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
+  WorksAiVideosRoute: WorksAiVideosRoute,
   WorksAllRoute: WorksAllRoute,
   WorksDeepooRoute: WorksDeepooRoute,
+  WorksGraphicsRoute: WorksGraphicsRoute,
   WorksLifaRoute: WorksLifaRoute,
+  WorksLogosRoute: WorksLogosRoute,
   WorksPearlozeRoute: WorksPearlozeRoute,
   WorksPinkstoriesRoute: WorksPinkstoriesRoute,
   WorksReviashRoute: WorksReviashRoute,
+  WorksThumbnailRoute: WorksThumbnailRoute,
+  WorksVideoEditingRoute: WorksVideoEditingRoute,
   WorksWeblanksRoute: WorksWeblanksRoute,
   WorksWepixRoute: WorksWepixRoute,
   WorksYazhiliRoute: WorksYazhiliRoute,

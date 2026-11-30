@@ -17,6 +17,11 @@ import wepixThumb from "@/assets/wepix/logo.jpg";
 import lifaThumb from "@/assets/lifa/summer_collection_banner.jpg";
 import weblanksThumb from "@/assets/weblanks/every_fit_2.jpg";
 import allProjectsThumb from "@/assets/all-projects-cover.jpg";
+import graphicsThumb from "@/assets/graphics/black_friday_sale.jpg";
+import logosThumb from "@/assets/logos/label_pvr_brand_board.png";
+import aiVideosThumb from "@/assets/ai-videos-cover.jpg";
+import videoEditingThumb from "@/assets/video-editing-cover.jpg";
+import thumbnailThumb from "@/assets/thumbnails/w48_a1.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -34,17 +39,31 @@ export const Route = createFileRoute("/")({
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-const PROJECTS = [
+const PROJECTS: {
+  id: string;
+  title: string;
+  cat: string;
+  year: string;
+  href: string;
+  thumb: string;
+  blurb: string;
+  imgPos?: string;
+}[] = [
   { id: "00", title: "All Projects", cat: "Archive · Every Piece", year: "2026", href: "/works/all", thumb: allProjectsThumb, blurb: "The complete archive - every banner, collection visual, reel and identity piece in one place." },
-  { id: "01", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system - logo, colour, and campaign toolkit for a digital media studio." },
-  { id: "02", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb, blurb: "Seasonal ad creatives and web banners built for high-velocity performance campaigns." },
-  { id: "03", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb, blurb: "Editorial fashion visuals and monthly campaign artwork across social and web." },
-  { id: "04", title: "Deepoo Designer", cat: "Identity · Design", year: "2023", href: "/works/deepoo", thumb: deepooThumb, blurb: "Festive sale identity and promotional design across print and digital placements." },
-  { id: "05", title: "Pinkstories", cat: "Social · Creative", year: "2023", href: "/works/pinkstories", thumb: pinkstoriesThumb, blurb: "Product-led social creatives with a consistent, elegant ethnic-wear visual language." },
-  { id: "06", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb, blurb: "New-arrival campaigns and digital brand assets for a growing fashion label." },
-  { id: "07", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb, blurb: "Playful kidswear campaign banners tuned for seasonal collection launches." },
-  { id: "08", title: "WeBlanks", cat: "Campaign · Social", year: "2024", href: "/works/weblanks", thumb: weblanksThumb, blurb: "Carousel campaign and crew-neck product creatives built for social-first launches." },
-] as const;
+  { id: "01", title: "Graphics", cat: "Banners · Social · Campaigns", year: "2026", href: "/works/graphics", thumb: graphicsThumb, blurb: "Hero banners, festive & Black Friday sale graphics, social carousels and brand campaign visuals." },
+  { id: "02", title: "Logos", cat: "Brand Identity · Marks", year: "2026", href: "/works/logos", thumb: logosThumb, imgPos: "object-top", blurb: "Logo concepts, geometric construction grids, colour systems and full brand identity boards." },
+  { id: "03", title: "AI Videos", cat: "Generative · Commercial Ads", year: "2026", href: "/works/ai-videos", thumb: aiVideosThumb, blurb: "AI-crafted commercial ad films and promotional event videos blending generative visuals with motion." },
+  { id: "04", title: "Video Editing", cat: "Reels · Ad Cutdowns · Motion", year: "2026", href: "/works/video-editing", thumb: videoEditingThumb, blurb: "High-retention vertical reels, paid performance ad edits, founder stories and fashion campaign cuts." },
+  { id: "05", title: "Thumbnail", cat: "Reel Covers · Hook Design", year: "2026", href: "/works/thumbnail", thumb: thumbnailThumb, imgPos: "object-top", blurb: "Scroll-stopping social and Reel cover thumbnails engineered with bold hooks and studio lighting." },
+  { id: "06", title: "Wepix", cat: "Brand · Identity", year: "2024", href: "/works/wepix", thumb: wepixThumb, blurb: "Full brand identity system - logo, colour, and campaign toolkit for a digital media studio." },
+  { id: "07", title: "Yazhili", cat: "Ad Creatives · Banners", year: "2024", href: "/works/yazhili", thumb: yazhiliThumb, blurb: "Seasonal ad creatives and web banners built for high-velocity performance campaigns." },
+  { id: "08", title: "Pearloze", cat: "Brand · Visual", year: "2024", href: "/works/pearloze", thumb: pearlozeThumb, blurb: "Editorial fashion visuals and monthly campaign artwork across social and web." },
+  { id: "09", title: "Deepoo Designer", cat: "Identity · Design", year: "2023", href: "/works/deepoo", thumb: deepooThumb, blurb: "Festive sale identity and promotional design across print and digital placements." },
+  { id: "10", title: "Pinkstories", cat: "Social · Creative", year: "2023", href: "/works/pinkstories", thumb: pinkstoriesThumb, blurb: "Product-led social creatives with a consistent, elegant ethnic-wear visual language." },
+  { id: "11", title: "Reviash", cat: "Brand · Digital", year: "2022", href: "/works/reviash", thumb: reviashThumb, blurb: "New-arrival campaigns and digital brand assets for a growing fashion label." },
+  { id: "12", title: "Lifa", cat: "Ad Creatives · Kidswear", year: "2024", href: "/works/lifa", thumb: lifaThumb, blurb: "Playful kidswear campaign banners tuned for seasonal collection launches." },
+  { id: "13", title: "WeBlanks", cat: "Campaign · Social", year: "2024", href: "/works/weblanks", thumb: weblanksThumb, blurb: "Carousel campaign and crew-neck product creatives built for social-first launches." },
+];
 
 const SKILL_GROUPS = [
   { n: "01", title: "Graphic Design", items: ["Photoshop", "Illustrator", "CorelDraw", "Logo & Identity", "Brochures", "Print Layout"] },
@@ -226,8 +245,61 @@ function Index() {
         </motion.div>
       </section>
 
+      {/* WORK */}
+      <section id="work" className="mx-auto mt-10 max-w-6xl scroll-mt-28 md:mt-24">
+        <div className="dashed-line mb-10 h-px" />
+        <SectionLabel>SELECTED WORK</SectionLabel>
+        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
+          Projects across <span className="italic text-accent">every surface</span> I design for.
+        </h2>
+        <p className="mt-5 max-w-2xl text-muted-foreground">
+          Brand systems, campaign creatives and video - each one shipped for a real brand.
+        </p>
+
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {PROJECTS.map((p, i) => (
+            <motion.div
+              key={p.id}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: (i % 3) * 0.08, ease }}
+            >
+              <Link
+                to={p.href}
+                className="glass-card group flex h-full flex-col overflow-hidden rounded-2xl transition-transform duration-300 hover:-translate-y-1"
+              >
+                <div className="aspect-[4/3] overflow-hidden border-b border-border">
+                  <img
+                    src={p.thumb}
+                    alt={`${p.title} - cover`}
+                    loading={i < 6 ? "eager" : "lazy"}
+                    className={`h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${p.imgPos ?? ""}`}
+                  />
+                </div>
+                <div className="flex flex-1 flex-col gap-2 p-5">
+                  <div className="flex items-center justify-between">
+                    <span className="tag">{p.id} · {p.cat}</span>
+                    <span className="tag">{p.year}</span>
+                  </div>
+                  <h3 className="serif-display text-2xl group-hover:text-accent md:text-3xl">{p.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{p.blurb}</p>
+                  <span className="tag mt-auto inline-flex items-center gap-1 pt-3 text-accent">
+                    VIEW CASE <ArrowUpRight className="h-3 w-3" />
+                  </span>
+                </div>
+              </Link>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className="mt-10">
+          <Link to="/works" className="tag bracket hover:text-foreground">ALL WORKS</Link>
+        </div>
+      </section>
+
       {/* ABOUT */}
-      <section id="about" className="mx-auto mt-10 max-w-6xl scroll-mt-28 md:mt-24">
+      <section id="about" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
         <div className="dashed-line mb-10 h-px" />
         <SectionLabel>ABOUT</SectionLabel>
         <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
@@ -329,59 +401,6 @@ function Index() {
               </motion.div>
             );
           })}
-        </div>
-      </section>
-
-      {/* WORK */}
-      <section id="work" className="mx-auto mt-20 max-w-6xl scroll-mt-28 md:mt-28">
-        <div className="dashed-line mb-10 h-px" />
-        <SectionLabel>SELECTED WORK</SectionLabel>
-        <h2 className="serif-display max-w-3xl text-4xl md:text-6xl">
-          Projects across <span className="italic text-accent">every surface</span> I design for.
-        </h2>
-        <p className="mt-5 max-w-2xl text-muted-foreground">
-          Brand systems, campaign creatives and video - each one shipped for a real brand.
-        </p>
-
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {PROJECTS.map((p, i) => (
-            <motion.div
-              key={p.id}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, delay: (i % 3) * 0.08, ease }}
-            >
-              <Link
-                to={p.href}
-                className="glass-card group flex h-full flex-col overflow-hidden rounded-2xl transition-transform duration-300 hover:-translate-y-1"
-              >
-                <div className="aspect-[4/3] overflow-hidden border-b border-border">
-                  <img
-                    src={p.thumb}
-                    alt={`${p.title} - cover`}
-                    loading={i < 3 ? "eager" : "lazy"}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col gap-2 p-5">
-                  <div className="flex items-center justify-between">
-                    <span className="tag">{p.id} · {p.cat}</span>
-                    <span className="tag">{p.year}</span>
-                  </div>
-                  <h3 className="serif-display text-2xl group-hover:text-accent md:text-3xl">{p.title}</h3>
-                  <p className="text-sm leading-relaxed text-muted-foreground">{p.blurb}</p>
-                  <span className="tag mt-auto inline-flex items-center gap-1 pt-3 text-accent">
-                    VIEW CASE <ArrowUpRight className="h-3 w-3" />
-                  </span>
-                </div>
-              </Link>
-            </motion.div>
-          ))}
-        </div>
-
-        <div className="mt-10">
-          <Link to="/works" className="tag bracket hover:text-foreground">ALL WORKS</Link>
         </div>
       </section>
 
